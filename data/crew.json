@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-11-28T16:31:54-05:00",
-  "syncedAtEt": "Sat Nov 28, 2026 · 4:31 PM ET",
+  "syncedAt": "2026-11-28T16:57:32-05:00",
+  "syncedAtEt": "Sat Nov 28, 2026 · 4:57 PM ET",
   "kpis": {
-    "weeklyUsedPct": 6.9,
+    "weeklyUsedPct": 7,
     "resetEt": "Mon Nov 30 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -59,11 +59,15 @@
     },
     {
       "name": "Rick",
-      "share": 7
+      "share": 6
     },
     {
       "name": "Myers",
       "share": 2
+    },
+    {
+      "name": "ICT TradeBOT",
+      "share": 1
     }
   ],
   "dayShare": [
@@ -98,8 +102,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Sat Nov 28, 2026 · 4:31 PM ET",
-      "lastSort": "2026-11-28T16:31:54-05:00",
+      "lastEt": "Sat Nov 28, 2026 · 4:57 PM ET",
+      "lastSort": "2026-11-28T16:57:32-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 37,
@@ -141,7 +145,7 @@
       "lastSort": "2026-11-15T19:15:15-05:00",
       "work": "Silver-bullet chart markup on a voice call; eval report still blocked on Lucid/TradePath",
       "needs": "Lucid sign-in + TradePath Terms",
-      "share": 0,
+      "share": 1,
       "routines": [
         "ChartingLens lesson + quiz",
         "Study bites",
@@ -237,7 +241,7 @@
       "lastSort": "2026-11-17T07:21:41-05:00",
       "work": "Morning rental check — flagged new and changed listings",
       "needs": "—",
-      "share": 7,
+      "share": 6,
       "routines": [
         "Morning rental listing check"
       ],
