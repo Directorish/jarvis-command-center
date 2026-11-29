@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-11-28T19:26:01-05:00",
-  "syncedAtEt": "Sat Nov 28, 2026 · 7:26 PM ET",
+  "syncedAt": "2026-11-28T19:57:22-05:00",
+  "syncedAtEt": "Sat Nov 28, 2026 · 7:57 PM ET",
   "kpis": {
-    "weeklyUsedPct": 8.5,
+    "weeklyUsedPct": 8.6,
     "resetEt": "Mon Nov 30 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -39,7 +39,7 @@
     },
     {
       "name": "MILO",
-      "share": 23
+      "share": 22
     },
     {
       "name": "Móvè",
@@ -73,7 +73,7 @@
   "dayShare": [
     {
       "day": "Mon Nov 23",
-      "pct": 1
+      "pct": 2
     },
     {
       "day": "Tue Nov 24",
@@ -89,7 +89,7 @@
     },
     {
       "day": "Fri Nov 27",
-      "pct": 16
+      "pct": 15
     },
     {
       "day": "Sat Nov 28",
@@ -106,8 +106,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Sat Nov 28, 2026 · 7:26 PM ET",
-      "lastSort": "2026-11-28T19:26:01-05:00",
+      "lastEt": "Sat Nov 28, 2026 · 7:57 PM ET",
+      "lastSort": "2026-11-28T19:57:22-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 32,
@@ -198,7 +198,7 @@
       "lastSort": "2026-11-14T21:07:58-05:00",
       "work": "Saturday nightly check-in sent; streaks awaiting reply",
       "needs": "Reply to nightly check-in",
-      "share": 23,
+      "share": 22,
       "routines": [
         "Morning life brief",
         "Nightly check-in"
