@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-11-28T19:57:22-05:00",
-  "syncedAtEt": "Sat Nov 28, 2026 · 7:57 PM ET",
+  "syncedAt": "2026-11-28T20:33:28-05:00",
+  "syncedAtEt": "Sat Nov 28, 2026 · 8:33 PM ET",
   "kpis": {
-    "weeklyUsedPct": 8.6,
+    "weeklyUsedPct": 9.4,
     "resetEt": "Mon Nov 30 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -35,15 +35,15 @@
   "usageTop": [
     {
       "name": "J.A.R.V.I.S",
-      "share": 32
+      "share": 34
     },
     {
       "name": "MILO",
-      "share": 22
+      "share": 21
     },
     {
       "name": "Móvè",
-      "share": 12
+      "share": 11
     },
     {
       "name": "ERICH",
@@ -51,11 +51,11 @@
     },
     {
       "name": "Salem",
-      "share": 8
+      "share": 7
     },
     {
       "name": "JasonX",
-      "share": 7
+      "share": 6
     },
     {
       "name": "Rick",
@@ -64,10 +64,6 @@
     {
       "name": "Myers",
       "share": 2
-    },
-    {
-      "name": "ICT TradeBOT",
-      "share": 1
     }
   ],
   "dayShare": [
@@ -77,15 +73,15 @@
     },
     {
       "day": "Tue Nov 24",
-      "pct": 26
+      "pct": 23
     },
     {
       "day": "Wed Nov 25",
-      "pct": 16
+      "pct": 13
     },
     {
       "day": "Thu Nov 26",
-      "pct": 16
+      "pct": 15
     },
     {
       "day": "Fri Nov 27",
@@ -93,11 +89,11 @@
     },
     {
       "day": "Sat Nov 28",
-      "pct": 13
+      "pct": 14
     },
     {
       "day": "Sun Nov 29",
-      "pct": 12
+      "pct": 18
     }
   ],
   "bots": [
@@ -106,11 +102,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Sat Nov 28, 2026 · 7:57 PM ET",
-      "lastSort": "2026-11-28T19:57:22-05:00",
+      "lastEt": "Sat Nov 28, 2026 · 8:33 PM ET",
+      "lastSort": "2026-11-28T20:33:28-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 32,
+      "share": 34,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -149,7 +145,7 @@
       "lastSort": "2026-11-15T19:15:15-05:00",
       "work": "Silver-bullet chart markup on a voice call; eval report still blocked on Lucid/TradePath",
       "needs": "Lucid sign-in + TradePath Terms",
-      "share": 1,
+      "share": 0,
       "routines": [
         "ChartingLens lesson + quiz",
         "Study bites",
@@ -183,7 +179,7 @@
       "lastSort": 1814,
       "work": "Work email debrief; new website quotes; booking follow-ups",
       "needs": "Draft approvals for pending client replies",
-      "share": 12,
+      "share": 11,
       "routines": [
         "Client/business/capital email debrief (~25/wk)"
       ],
@@ -198,7 +194,7 @@
       "lastSort": "2026-11-14T21:07:58-05:00",
       "work": "Saturday nightly check-in sent; streaks awaiting reply",
       "needs": "Reply to nightly check-in",
-      "share": 22,
+      "share": 21,
       "routines": [
         "Morning life brief",
         "Nightly check-in"
@@ -214,7 +210,7 @@
       "lastSort": 1020,
       "work": "No readable chat since Oct 20; morning warehouse listings still consuming usage",
       "needs": "—",
-      "share": 8,
+      "share": 7,
       "routines": [
         "Morning warehouse listings (~55/wk)"
       ],
@@ -229,7 +225,7 @@
       "lastSort": "2026-11-18T05:25:00-05:00",
       "work": "Week 1 Day 3 chest + abs card sent",
       "needs": "—",
-      "share": 7,
+      "share": 6,
       "routines": [
         "5:30 AM workout check-in",
         "Post-workout log check"
