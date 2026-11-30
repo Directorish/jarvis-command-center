@@ -1,6 +1,6 @@
 {
-  "syncedAt": "2026-11-30T05:26:54-05:00",
-  "syncedAtEt": "Mon Nov 30, 2026 · 5:26 AM ET",
+  "syncedAt": "2026-11-30T05:56:18-05:00",
+  "syncedAtEt": "Mon Nov 30, 2026 · 5:56 AM ET",
   "kpis": {
     "weeklyUsedPct": 14.4,
     "resetEt": "Mon Nov 30 · 6:33 PM ET",
@@ -51,7 +51,7 @@
     },
     {
       "name": "Móvè",
-      "share": 7
+      "share": 8
     },
     {
       "name": "ERICH",
@@ -59,7 +59,7 @@
     },
     {
       "name": "JasonX",
-      "share": 6
+      "share": 5
     },
     {
       "name": "Rick",
@@ -97,11 +97,11 @@
     },
     {
       "day": "Sun Nov 29",
-      "pct": 43
+      "pct": 42
     },
     {
       "day": "Mon Nov 30",
-      "pct": 4
+      "pct": 5
     }
   ],
   "bots": [
@@ -110,8 +110,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Mon Nov 30, 2026 · 5:26 AM ET",
-      "lastSort": "2026-11-30T05:26:54-05:00",
+      "lastEt": "Mon Nov 30, 2026 · 5:56 AM ET",
+      "lastSort": "2026-11-30T05:56:18-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 27,
@@ -187,7 +187,7 @@
       "lastSort": 1814,
       "work": "Work email debrief; new website quotes; booking follow-ups",
       "needs": "Draft approvals for pending client replies",
-      "share": 7,
+      "share": 8,
       "routines": [
         "Client/business/capital email debrief (~25/wk)"
       ],
@@ -233,7 +233,7 @@
       "lastSort": "2026-11-18T05:25:00-05:00",
       "work": "Week 1 Day 3 chest + abs card sent",
       "needs": "—",
-      "share": 6,
+      "share": 5,
       "routines": [
         "5:30 AM workout check-in",
         "Post-workout log check"
