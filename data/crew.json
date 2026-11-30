@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-11-30T04:58:28-05:00",
-  "syncedAtEt": "Mon Nov 30, 2026 · 4:58 AM ET",
+  "syncedAt": "2026-11-30T05:26:54-05:00",
+  "syncedAtEt": "Mon Nov 30, 2026 · 5:26 AM ET",
   "kpis": {
-    "weeklyUsedPct": 14.2,
+    "weeklyUsedPct": 14.4,
     "resetEt": "Mon Nov 30 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -35,7 +35,7 @@
   "usageTop": [
     {
       "name": "J.A.R.V.I.S",
-      "share": 28
+      "share": 27
     },
     {
       "name": "MILO",
@@ -59,7 +59,7 @@
     },
     {
       "name": "JasonX",
-      "share": 5
+      "share": 6
     },
     {
       "name": "Rick",
@@ -85,11 +85,11 @@
     },
     {
       "day": "Thu Nov 26",
-      "pct": 12
+      "pct": 11
     },
     {
       "day": "Fri Nov 27",
-      "pct": 10
+      "pct": 9
     },
     {
       "day": "Sat Nov 28",
@@ -101,7 +101,7 @@
     },
     {
       "day": "Mon Nov 30",
-      "pct": 2
+      "pct": 4
     }
   ],
   "bots": [
@@ -110,11 +110,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Mon Nov 30, 2026 · 4:58 AM ET",
-      "lastSort": "2026-11-30T04:58:28-05:00",
+      "lastEt": "Mon Nov 30, 2026 · 5:26 AM ET",
+      "lastSort": "2026-11-30T05:26:54-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 28,
+      "share": 27,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -233,7 +233,7 @@
       "lastSort": "2026-11-18T05:25:00-05:00",
       "work": "Week 1 Day 3 chest + abs card sent",
       "needs": "—",
-      "share": 5,
+      "share": 6,
       "routines": [
         "5:30 AM workout check-in",
         "Post-workout log check"
