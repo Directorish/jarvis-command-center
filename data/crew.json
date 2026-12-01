@@ -1,6 +1,6 @@
 {
-  "syncedAt": "2026-12-01T03:28:08-05:00",
-  "syncedAtEt": "Tue Dec 1, 2026 · 3:28 AM ET",
+  "syncedAt": "2026-12-01T03:55:23-05:00",
+  "syncedAtEt": "Tue Dec 1, 2026 · 3:55 AM ET",
   "kpis": {
     "weeklyUsedPct": 0.1,
     "resetEt": "Mon Dec 7 · 6:33 PM ET",
@@ -35,11 +35,11 @@
   "usageTop": [
     {
       "name": "J.A.R.V.I.S",
-      "share": 57
+      "share": 59
     },
     {
       "name": "MILO",
-      "share": 43
+      "share": 41
     }
   ],
   "dayShare": [
@@ -58,11 +58,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Tue Dec 1, 2026 · 3:28 AM ET",
-      "lastSort": "2026-12-01T03:28:08-05:00",
+      "lastEt": "Tue Dec 1, 2026 · 3:55 AM ET",
+      "lastSort": "2026-12-01T03:55:23-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 57,
+      "share": 59,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -150,7 +150,7 @@
       "lastSort": "2026-11-14T21:07:58-05:00",
       "work": "Saturday nightly check-in sent; streaks awaiting reply",
       "needs": "Reply to nightly check-in",
-      "share": 43,
+      "share": 41,
       "routines": [
         "Morning life brief",
         "Nightly check-in"
