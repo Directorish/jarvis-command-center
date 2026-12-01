@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-01T16:00:25-05:00",
-  "syncedAtEt": "Tue Dec 1, 2026 · 4:00 PM ET",
+  "syncedAt": "2026-12-01T16:29:26-05:00",
+  "syncedAtEt": "Tue Dec 1, 2026 · 4:29 PM ET",
   "kpis": {
-    "weeklyUsedPct": 1.3,
+    "weeklyUsedPct": 1.4,
     "resetEt": "Mon Dec 7 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -35,11 +35,11 @@
   "usageTop": [
     {
       "name": "J.A.R.V.I.S",
-      "share": 36
+      "share": 39
     },
     {
       "name": "Móvè",
-      "share": 28
+      "share": 26
     },
     {
       "name": "ERICH",
@@ -55,7 +55,7 @@
     },
     {
       "name": "Rick",
-      "share": 7
+      "share": 6
     }
   ],
   "dayShare": [
@@ -70,11 +70,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Tue Dec 1, 2026 · 4:00 PM ET",
-      "lastSort": "2026-12-01T16:00:25-05:00",
+      "lastEt": "Tue Dec 1, 2026 · 4:29 PM ET",
+      "lastSort": "2026-12-01T16:29:26-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 36,
+      "share": 39,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -147,7 +147,7 @@
       "lastSort": 1814,
       "work": "Work email debrief; new website quotes; booking follow-ups",
       "needs": "Draft approvals for pending client replies",
-      "share": 28,
+      "share": 26,
       "routines": [
         "Client/business/capital email debrief (~25/wk)"
       ],
@@ -209,7 +209,7 @@
       "lastSort": "2026-11-17T07:21:41-05:00",
       "work": "Morning rental check — flagged new and changed listings",
       "needs": "—",
-      "share": 7,
+      "share": 6,
       "routines": [
         "Morning rental listing check"
       ],
