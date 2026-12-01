@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-01T05:28:28-05:00",
-  "syncedAtEt": "Tue Dec 1, 2026 · 5:28 AM ET",
+  "syncedAt": "2026-12-01T05:59:42-05:00",
+  "syncedAtEt": "Tue Dec 1, 2026 · 5:59 AM ET",
   "kpis": {
-    "weeklyUsedPct": 0.2,
+    "weeklyUsedPct": 0.3,
     "resetEt": "Mon Dec 7 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -35,25 +35,25 @@
   "usageTop": [
     {
       "name": "J.A.R.V.I.S",
-      "share": 39
+      "share": 29
+    },
+    {
+      "name": "Móvè",
+      "share": 26
     },
     {
       "name": "JasonX",
-      "share": 35
+      "share": 26
     },
     {
       "name": "MILO",
-      "share": 26
+      "share": 19
     }
   ],
   "dayShare": [
     {
-      "day": "Mon Nov 30",
-      "pct": 1
-    },
-    {
       "day": "Tue Dec 1",
-      "pct": 99
+      "pct": 100
     }
   ],
   "bots": [
@@ -62,11 +62,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Tue Dec 1, 2026 · 5:28 AM ET",
-      "lastSort": "2026-12-01T05:28:28-05:00",
+      "lastEt": "Tue Dec 1, 2026 · 5:59 AM ET",
+      "lastSort": "2026-12-01T05:59:42-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 39,
+      "share": 29,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -139,7 +139,7 @@
       "lastSort": 1814,
       "work": "Work email debrief; new website quotes; booking follow-ups",
       "needs": "Draft approvals for pending client replies",
-      "share": 0,
+      "share": 26,
       "routines": [
         "Client/business/capital email debrief (~25/wk)"
       ],
@@ -154,7 +154,7 @@
       "lastSort": "2026-11-14T21:07:58-05:00",
       "work": "Saturday nightly check-in sent; streaks awaiting reply",
       "needs": "Reply to nightly check-in",
-      "share": 26,
+      "share": 19,
       "routines": [
         "Morning life brief",
         "Nightly check-in"
@@ -185,7 +185,7 @@
       "lastSort": "2026-11-18T05:25:00-05:00",
       "work": "Week 1 Day 3 chest + abs card sent",
       "needs": "—",
-      "share": 35,
+      "share": 26,
       "routines": [
         "5:30 AM workout check-in",
         "Post-workout log check"
