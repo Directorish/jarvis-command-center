@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-02T08:01:04-05:00",
-  "syncedAtEt": "Wed Dec 2, 2026 · 8:01 AM ET",
+  "syncedAt": "2026-12-02T08:34:42-05:00",
+  "syncedAtEt": "Wed Dec 2, 2026 · 8:34 AM ET",
   "kpis": {
-    "weeklyUsedPct": 2.2,
+    "weeklyUsedPct": 2.4,
     "resetEt": "Mon Dec 7 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -35,41 +35,41 @@
   "usageTop": [
     {
       "name": "J.A.R.V.I.S",
-      "share": 31
+      "share": 33
     },
     {
       "name": "Móvè",
-      "share": 27
+      "share": 26
     },
     {
       "name": "MILO",
-      "share": 13
+      "share": 12
     },
     {
       "name": "JasonX",
-      "share": 10
+      "share": 9
+    },
+    {
+      "name": "ERICH",
+      "share": 9
     },
     {
       "name": "Rick",
       "share": 7
     },
     {
-      "name": "ERICH",
-      "share": 7
-    },
-    {
       "name": "Myers",
-      "share": 5
+      "share": 4
     }
   ],
   "dayShare": [
     {
       "day": "Tue Dec 1",
-      "pct": 69
+      "pct": 64
     },
     {
       "day": "Wed Dec 2",
-      "pct": 31
+      "pct": 36
     }
   ],
   "bots": [
@@ -78,11 +78,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Wed Dec 2, 2026 · 8:01 AM ET",
-      "lastSort": "2026-12-02T08:01:04-05:00",
+      "lastEt": "Wed Dec 2, 2026 · 8:34 AM ET",
+      "lastSort": "2026-12-02T08:34:42-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 31,
+      "share": 33,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -155,7 +155,7 @@
       "lastSort": 1814,
       "work": "Work email debrief; new website quotes; booking follow-ups",
       "needs": "Draft approvals for pending client replies",
-      "share": 27,
+      "share": 26,
       "routines": [
         "Client/business/capital email debrief (~25/wk)"
       ],
@@ -170,7 +170,7 @@
       "lastSort": "2026-11-14T21:07:58-05:00",
       "work": "Saturday nightly check-in sent; streaks awaiting reply",
       "needs": "Reply to nightly check-in",
-      "share": 13,
+      "share": 12,
       "routines": [
         "Morning life brief",
         "Nightly check-in"
@@ -201,7 +201,7 @@
       "lastSort": "2026-11-18T05:25:00-05:00",
       "work": "Week 1 Day 3 chest + abs card sent",
       "needs": "—",
-      "share": 10,
+      "share": 9,
       "routines": [
         "5:30 AM workout check-in",
         "Post-workout log check"
@@ -232,7 +232,7 @@
       "lastSort": "2026-11-14T12:12:09-05:00",
       "work": "Flagged a new credit-file alert and asked for a look at the details",
       "needs": "Review the credit-file alert",
-      "share": 7,
+      "share": 9,
       "routines": [
         "Daily finance debrief",
         "Charge watch"
@@ -248,7 +248,7 @@
       "lastSort": 937,
       "work": "Last readable: movie recommendation card",
       "needs": "—",
-      "share": 5,
+      "share": 4,
       "routines": [],
       "group": "other"
     },
