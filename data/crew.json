@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-02T14:27:36-05:00",
-  "syncedAtEt": "Wed Dec 2, 2026 · 2:27 PM ET",
+  "syncedAt": "2026-12-02T14:56:29-05:00",
+  "syncedAtEt": "Wed Dec 2, 2026 · 2:56 PM ET",
   "kpis": {
-    "weeklyUsedPct": 3.2,
+    "weeklyUsedPct": 3.3,
     "resetEt": "Mon Dec 7 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -35,11 +35,11 @@
   "usageTop": [
     {
       "name": "J.A.R.V.I.S",
-      "share": 30
+      "share": 29
     },
     {
       "name": "Móvè",
-      "share": 26
+      "share": 29
     },
     {
       "name": "ICT TradeBOT",
@@ -47,7 +47,7 @@
     },
     {
       "name": "MILO",
-      "share": 9
+      "share": 8
     },
     {
       "name": "ERICH",
@@ -55,7 +55,7 @@
     },
     {
       "name": "JasonX",
-      "share": 7
+      "share": 6
     },
     {
       "name": "Rick",
@@ -69,11 +69,11 @@
   "dayShare": [
     {
       "day": "Tue Dec 1",
-      "pct": 45
+      "pct": 44
     },
     {
       "day": "Wed Dec 2",
-      "pct": 55
+      "pct": 56
     }
   ],
   "bots": [
@@ -82,11 +82,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Wed Dec 2, 2026 · 2:27 PM ET",
-      "lastSort": "2026-12-02T14:27:36-05:00",
+      "lastEt": "Wed Dec 2, 2026 · 2:56 PM ET",
+      "lastSort": "2026-12-02T14:56:29-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 30,
+      "share": 29,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -159,7 +159,7 @@
       "lastSort": 1814,
       "work": "Work email debrief; new website quotes; booking follow-ups",
       "needs": "Draft approvals for pending client replies",
-      "share": 26,
+      "share": 29,
       "routines": [
         "Client/business/capital email debrief (~25/wk)"
       ],
@@ -174,7 +174,7 @@
       "lastSort": "2026-11-14T21:07:58-05:00",
       "work": "Saturday nightly check-in sent; streaks awaiting reply",
       "needs": "Reply to nightly check-in",
-      "share": 9,
+      "share": 8,
       "routines": [
         "Morning life brief",
         "Nightly check-in"
@@ -205,7 +205,7 @@
       "lastSort": "2026-11-18T05:25:00-05:00",
       "work": "Week 1 Day 3 chest + abs card sent",
       "needs": "—",
-      "share": 7,
+      "share": 6,
       "routines": [
         "5:30 AM workout check-in",
         "Post-workout log check"
