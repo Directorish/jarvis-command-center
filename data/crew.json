@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-02T12:57:22-05:00",
-  "syncedAtEt": "Wed Dec 2, 2026 · 12:57 PM ET",
+  "syncedAt": "2026-12-02T13:30:36-05:00",
+  "syncedAtEt": "Wed Dec 2, 2026 · 1:30 PM ET",
   "kpis": {
-    "weeklyUsedPct": 3.1,
+    "weeklyUsedPct": 3.2,
     "resetEt": "Mon Dec 7 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -35,15 +35,15 @@
   "usageTop": [
     {
       "name": "J.A.R.V.I.S",
-      "share": 29
+      "share": 30
     },
     {
       "name": "Móvè",
-      "share": 27
+      "share": 26
     },
     {
       "name": "ICT TradeBOT",
-      "share": 13
+      "share": 12
     },
     {
       "name": "MILO",
@@ -69,11 +69,11 @@
   "dayShare": [
     {
       "day": "Tue Dec 1",
-      "pct": 46
+      "pct": 45
     },
     {
       "day": "Wed Dec 2",
-      "pct": 54
+      "pct": 55
     }
   ],
   "bots": [
@@ -82,11 +82,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Wed Dec 2, 2026 · 12:57 PM ET",
-      "lastSort": "2026-12-02T12:57:22-05:00",
+      "lastEt": "Wed Dec 2, 2026 · 1:30 PM ET",
+      "lastSort": "2026-12-02T13:30:36-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 29,
+      "share": 30,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -125,7 +125,7 @@
       "lastSort": "2026-11-15T19:15:15-05:00",
       "work": "Silver-bullet chart markup on a voice call; eval report still blocked on Lucid/TradePath",
       "needs": "Lucid sign-in + TradePath Terms",
-      "share": 13,
+      "share": 12,
       "routines": [
         "ChartingLens lesson + quiz",
         "Study bites",
@@ -159,7 +159,7 @@
       "lastSort": 1814,
       "work": "Work email debrief; new website quotes; booking follow-ups",
       "needs": "Draft approvals for pending client replies",
-      "share": 27,
+      "share": 26,
       "routines": [
         "Client/business/capital email debrief (~25/wk)"
       ],
