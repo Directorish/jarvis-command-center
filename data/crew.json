@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-02T15:59:01-05:00",
-  "syncedAtEt": "Wed Dec 2, 2026 · 3:59 PM ET",
+  "syncedAt": "2026-12-02T16:25:21-05:00",
+  "syncedAtEt": "Wed Dec 2, 2026 · 4:25 PM ET",
   "kpis": {
-    "weeklyUsedPct": 3.3,
+    "weeklyUsedPct": 3.4,
     "resetEt": "Mon Dec 7 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -35,15 +35,15 @@
   "usageTop": [
     {
       "name": "J.A.R.V.I.S",
-      "share": 29
+      "share": 31
     },
     {
       "name": "Móvè",
-      "share": 29
+      "share": 28
     },
     {
       "name": "ICT TradeBOT",
-      "share": 12
+      "share": 11
     },
     {
       "name": "MILO",
@@ -82,11 +82,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Wed Dec 2, 2026 · 3:59 PM ET",
-      "lastSort": "2026-12-02T15:59:01-05:00",
+      "lastEt": "Wed Dec 2, 2026 · 4:25 PM ET",
+      "lastSort": "2026-12-02T16:25:21-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 29,
+      "share": 31,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -125,7 +125,7 @@
       "lastSort": "2026-11-15T19:15:15-05:00",
       "work": "Silver-bullet chart markup on a voice call; eval report still blocked on Lucid/TradePath",
       "needs": "Lucid sign-in + TradePath Terms",
-      "share": 12,
+      "share": 11,
       "routines": [
         "ChartingLens lesson + quiz",
         "Study bites",
@@ -159,7 +159,7 @@
       "lastSort": 1814,
       "work": "Work email debrief; new website quotes; booking follow-ups",
       "needs": "Draft approvals for pending client replies",
-      "share": 29,
+      "share": 28,
       "routines": [
         "Client/business/capital email debrief (~25/wk)"
       ],
