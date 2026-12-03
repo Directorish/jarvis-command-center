@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-03T04:58:41-05:00",
-  "syncedAtEt": "Thu Dec 3, 2026 · 4:58 AM ET",
+  "syncedAt": "2026-12-03T05:27:22-05:00",
+  "syncedAtEt": "Thu Dec 3, 2026 · 5:27 AM ET",
   "kpis": {
-    "weeklyUsedPct": 3.6,
+    "weeklyUsedPct": 3.7,
     "resetEt": "Mon Dec 7 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -43,18 +43,18 @@
     },
     {
       "name": "ICT TradeBOT",
-      "share": 11
+      "share": 10
     },
     {
       "name": "MILO",
       "share": 10
     },
     {
-      "name": "ERICH",
-      "share": 6
+      "name": "JasonX",
+      "share": 7
     },
     {
-      "name": "JasonX",
+      "name": "ERICH",
       "share": 6
     },
     {
@@ -69,15 +69,15 @@
   "dayShare": [
     {
       "day": "Tue Dec 1",
-      "pct": 39
+      "pct": 38
     },
     {
       "day": "Wed Dec 2",
-      "pct": 57
+      "pct": 56
     },
     {
       "day": "Thu Dec 3",
-      "pct": 4
+      "pct": 6
     }
   ],
   "bots": [
@@ -86,8 +86,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Thu Dec 3, 2026 · 4:58 AM ET",
-      "lastSort": "2026-12-03T04:58:41-05:00",
+      "lastEt": "Thu Dec 3, 2026 · 5:27 AM ET",
+      "lastSort": "2026-12-03T05:27:22-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 30,
@@ -129,7 +129,7 @@
       "lastSort": "2026-11-15T19:15:15-05:00",
       "work": "Silver-bullet chart markup on a voice call; eval report still blocked on Lucid/TradePath",
       "needs": "Lucid sign-in + TradePath Terms",
-      "share": 11,
+      "share": 10,
       "routines": [
         "ChartingLens lesson + quiz",
         "Study bites",
@@ -209,7 +209,7 @@
       "lastSort": "2026-11-18T05:25:00-05:00",
       "work": "Week 1 Day 3 chest + abs card sent",
       "needs": "—",
-      "share": 6,
+      "share": 7,
       "routines": [
         "5:30 AM workout check-in",
         "Post-workout log check"
