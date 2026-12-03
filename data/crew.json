@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-03T10:04:55-05:00",
-  "syncedAtEt": "Thu Dec 3, 2026 · 10:04 AM ET",
+  "syncedAt": "2026-12-03T10:30:29-05:00",
+  "syncedAtEt": "Thu Dec 3, 2026 · 10:30 AM ET",
   "kpis": {
-    "weeklyUsedPct": 4.6,
+    "weeklyUsedPct": 4.9,
     "resetEt": "Mon Dec 7 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -39,11 +39,11 @@
     },
     {
       "name": "Móvè",
-      "share": 26
+      "share": 25
     },
     {
       "name": "ICT TradeBOT",
-      "share": 12
+      "share": 15
     },
     {
       "name": "MILO",
@@ -55,11 +55,11 @@
     },
     {
       "name": "JasonX",
-      "share": 7
+      "share": 6
     },
     {
       "name": "Rick",
-      "share": 6
+      "share": 5
     },
     {
       "name": "Myers",
@@ -69,15 +69,15 @@
   "dayShare": [
     {
       "day": "Tue Dec 1",
-      "pct": 31
+      "pct": 29
     },
     {
       "day": "Wed Dec 2",
-      "pct": 45
+      "pct": 43
     },
     {
       "day": "Thu Dec 3",
-      "pct": 24
+      "pct": 28
     }
   ],
   "bots": [
@@ -86,8 +86,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Thu Dec 3, 2026 · 10:04 AM ET",
-      "lastSort": "2026-12-03T10:04:55-05:00",
+      "lastEt": "Thu Dec 3, 2026 · 10:30 AM ET",
+      "lastSort": "2026-12-03T10:30:29-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 30,
@@ -129,7 +129,7 @@
       "lastSort": "2026-11-15T19:15:15-05:00",
       "work": "Silver-bullet chart markup on a voice call; eval report still blocked on Lucid/TradePath",
       "needs": "Lucid sign-in + TradePath Terms",
-      "share": 12,
+      "share": 15,
       "routines": [
         "ChartingLens lesson + quiz",
         "Study bites",
@@ -163,7 +163,7 @@
       "lastSort": 1814,
       "work": "Work email debrief; new website quotes; booking follow-ups",
       "needs": "Draft approvals for pending client replies",
-      "share": 26,
+      "share": 25,
       "routines": [
         "Client/business/capital email debrief (~25/wk)"
       ],
@@ -209,7 +209,7 @@
       "lastSort": "2026-11-18T05:25:00-05:00",
       "work": "Week 1 Day 3 chest + abs card sent",
       "needs": "—",
-      "share": 7,
+      "share": 6,
       "routines": [
         "5:30 AM workout check-in",
         "Post-workout log check"
@@ -225,7 +225,7 @@
       "lastSort": "2026-11-17T07:21:41-05:00",
       "work": "Morning rental check — flagged new and changed listings",
       "needs": "—",
-      "share": 6,
+      "share": 5,
       "routines": [
         "Morning rental listing check"
       ],
