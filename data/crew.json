@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-02T20:55:56-05:00",
-  "syncedAtEt": "Wed Dec 2, 2026 · 8:55 PM ET",
+  "syncedAt": "2026-12-02T21:31:01-05:00",
+  "syncedAtEt": "Wed Dec 2, 2026 · 9:31 PM ET",
   "kpis": {
-    "weeklyUsedPct": 3.5,
+    "weeklyUsedPct": 3.6,
     "resetEt": "Mon Dec 7 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -35,11 +35,11 @@
   "usageTop": [
     {
       "name": "Móvè",
-      "share": 31
+      "share": 30
     },
     {
       "name": "J.A.R.V.I.S",
-      "share": 30
+      "share": 29
     },
     {
       "name": "ICT TradeBOT",
@@ -47,7 +47,7 @@
     },
     {
       "name": "MILO",
-      "share": 8
+      "share": 10
     },
     {
       "name": "ERICH",
@@ -69,11 +69,15 @@
   "dayShare": [
     {
       "day": "Tue Dec 1",
-      "pct": 41
+      "pct": 40
     },
     {
       "day": "Wed Dec 2",
-      "pct": 59
+      "pct": 58
+    },
+    {
+      "day": "Thu Dec 3",
+      "pct": 2
     }
   ],
   "bots": [
@@ -82,11 +86,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Wed Dec 2, 2026 · 8:55 PM ET",
-      "lastSort": "2026-12-02T20:55:56-05:00",
+      "lastEt": "Wed Dec 2, 2026 · 9:31 PM ET",
+      "lastSort": "2026-12-02T21:31:01-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 30,
+      "share": 29,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -159,7 +163,7 @@
       "lastSort": 1814,
       "work": "Work email debrief; new website quotes; booking follow-ups",
       "needs": "Draft approvals for pending client replies",
-      "share": 31,
+      "share": 30,
       "routines": [
         "Client/business/capital email debrief (~25/wk)"
       ],
@@ -174,7 +178,7 @@
       "lastSort": "2026-11-14T21:07:58-05:00",
       "work": "Saturday nightly check-in sent; streaks awaiting reply",
       "needs": "Reply to nightly check-in",
-      "share": 8,
+      "share": 10,
       "routines": [
         "Morning life brief",
         "Nightly check-in"
