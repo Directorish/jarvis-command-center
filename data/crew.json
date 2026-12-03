@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-03T16:34:36-05:00",
-  "syncedAtEt": "Thu Dec 3, 2026 · 4:34 PM ET",
+  "syncedAt": "2026-12-03T17:04:53-05:00",
+  "syncedAtEt": "Thu Dec 3, 2026 · 5:04 PM ET",
   "kpis": {
-    "weeklyUsedPct": 5.4,
+    "weeklyUsedPct": 5.5,
     "resetEt": "Mon Dec 7 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -35,7 +35,7 @@
   "usageTop": [
     {
       "name": "J.A.R.V.I.S",
-      "share": 32
+      "share": 31
     },
     {
       "name": "Móvè",
@@ -63,13 +63,13 @@
     },
     {
       "name": "Myers",
-      "share": 2
+      "share": 3
     }
   ],
   "dayShare": [
     {
       "day": "Tue Dec 1",
-      "pct": 27
+      "pct": 26
     },
     {
       "day": "Wed Dec 2",
@@ -77,7 +77,7 @@
     },
     {
       "day": "Thu Dec 3",
-      "pct": 35
+      "pct": 36
     }
   ],
   "bots": [
@@ -86,11 +86,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Thu Dec 3, 2026 · 4:34 PM ET",
-      "lastSort": "2026-12-03T16:34:36-05:00",
+      "lastEt": "Thu Dec 3, 2026 · 5:04 PM ET",
+      "lastSort": "2026-12-03T17:04:53-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 32,
+      "share": 31,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -256,7 +256,7 @@
       "lastSort": 937,
       "work": "Last readable: movie recommendation card",
       "needs": "—",
-      "share": 2,
+      "share": 3,
       "routines": [],
       "group": "other"
     },
