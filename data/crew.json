@@ -1,6 +1,6 @@
 {
-  "syncedAt": "2026-12-02T22:01:45-05:00",
-  "syncedAtEt": "Wed Dec 2, 2026 · 10:01 PM ET",
+  "syncedAt": "2026-12-02T22:33:19-05:00",
+  "syncedAtEt": "Wed Dec 2, 2026 · 10:33 PM ET",
   "kpis": {
     "weeklyUsedPct": 3.6,
     "resetEt": "Mon Dec 7 · 6:33 PM ET",
@@ -39,11 +39,11 @@
     },
     {
       "name": "J.A.R.V.I.S",
-      "share": 29
+      "share": 30
     },
     {
       "name": "ICT TradeBOT",
-      "share": 11
+      "share": 10
     },
     {
       "name": "MILO",
@@ -86,11 +86,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Wed Dec 2, 2026 · 10:01 PM ET",
-      "lastSort": "2026-12-02T22:01:45-05:00",
+      "lastEt": "Wed Dec 2, 2026 · 10:33 PM ET",
+      "lastSort": "2026-12-02T22:33:19-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 29,
+      "share": 30,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -129,7 +129,7 @@
       "lastSort": "2026-11-15T19:15:15-05:00",
       "work": "Silver-bullet chart markup on a voice call; eval report still blocked on Lucid/TradePath",
       "needs": "Lucid sign-in + TradePath Terms",
-      "share": 11,
+      "share": 10,
       "routines": [
         "ChartingLens lesson + quiz",
         "Study bites",
