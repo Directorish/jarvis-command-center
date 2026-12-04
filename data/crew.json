@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-04T14:27:32-05:00",
-  "syncedAtEt": "Fri Dec 4, 2026 · 2:27 PM ET",
+  "syncedAt": "2026-12-04T15:02:07-05:00",
+  "syncedAtEt": "Fri Dec 4, 2026 · 3:02 PM ET",
   "kpis": {
-    "weeklyUsedPct": 7.2,
+    "weeklyUsedPct": 7.3,
     "resetEt": "Mon Dec 7 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -35,11 +35,11 @@
   "usageTop": [
     {
       "name": "J.A.R.V.I.S",
-      "share": 32
+      "share": 31
     },
     {
       "name": "Móvè",
-      "share": 27
+      "share": 28
     },
     {
       "name": "ICT TradeBOT",
@@ -73,7 +73,7 @@
     },
     {
       "day": "Wed Dec 2",
-      "pct": 27
+      "pct": 26
     },
     {
       "day": "Thu Dec 3",
@@ -81,7 +81,7 @@
     },
     {
       "day": "Fri Dec 4",
-      "pct": 25
+      "pct": 26
     }
   ],
   "bots": [
@@ -90,11 +90,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Fri Dec 4, 2026 · 2:27 PM ET",
-      "lastSort": "2026-12-04T14:27:32-05:00",
+      "lastEt": "Fri Dec 4, 2026 · 3:02 PM ET",
+      "lastSort": "2026-12-04T15:02:07-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 32,
+      "share": 31,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -167,7 +167,7 @@
       "lastSort": 1814,
       "work": "Work email debrief; new website quotes; booking follow-ups",
       "needs": "Draft approvals for pending client replies",
-      "share": 27,
+      "share": 28,
       "routines": [
         "Client/business/capital email debrief (~25/wk)"
       ],
