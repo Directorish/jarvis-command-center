@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-04T16:00:19-05:00",
-  "syncedAtEt": "Fri Dec 4, 2026 · 4:00 PM ET",
+  "syncedAt": "2026-12-04T16:27:26-05:00",
+  "syncedAtEt": "Fri Dec 4, 2026 · 4:27 PM ET",
   "kpis": {
-    "weeklyUsedPct": 7.3,
+    "weeklyUsedPct": 7.4,
     "resetEt": "Mon Dec 7 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -35,7 +35,7 @@
   "usageTop": [
     {
       "name": "J.A.R.V.I.S",
-      "share": 31
+      "share": 32
     },
     {
       "name": "Móvè",
@@ -47,7 +47,7 @@
     },
     {
       "name": "MILO",
-      "share": 9
+      "share": 8
     },
     {
       "name": "ERICH",
@@ -90,11 +90,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Fri Dec 4, 2026 · 4:00 PM ET",
-      "lastSort": "2026-12-04T16:00:19-05:00",
+      "lastEt": "Fri Dec 4, 2026 · 4:27 PM ET",
+      "lastSort": "2026-12-04T16:27:26-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 31,
+      "share": 32,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -182,7 +182,7 @@
       "lastSort": "2026-11-14T21:07:58-05:00",
       "work": "Saturday nightly check-in sent; streaks awaiting reply",
       "needs": "Reply to nightly check-in",
-      "share": 9,
+      "share": 8,
       "routines": [
         "Morning life brief",
         "Nightly check-in"
