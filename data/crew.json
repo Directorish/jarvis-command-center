@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-04T13:01:30-05:00",
-  "syncedAtEt": "Fri Dec 4, 2026 · 1:01 PM ET",
+  "syncedAt": "2026-12-04T13:26:29-05:00",
+  "syncedAtEt": "Fri Dec 4, 2026 · 1:26 PM ET",
   "kpis": {
-    "weeklyUsedPct": 7,
+    "weeklyUsedPct": 7.2,
     "resetEt": "Mon Dec 7 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -35,7 +35,7 @@
   "usageTop": [
     {
       "name": "J.A.R.V.I.S",
-      "share": 31
+      "share": 32
     },
     {
       "name": "Móvè",
@@ -43,7 +43,7 @@
     },
     {
       "name": "ICT TradeBOT",
-      "share": 10
+      "share": 11
     },
     {
       "name": "MILO",
@@ -51,7 +51,7 @@
     },
     {
       "name": "ERICH",
-      "share": 7
+      "share": 6
     },
     {
       "name": "JasonX",
@@ -73,15 +73,15 @@
     },
     {
       "day": "Wed Dec 2",
-      "pct": 28
+      "pct": 27
     },
     {
       "day": "Thu Dec 3",
-      "pct": 30
+      "pct": 29
     },
     {
       "day": "Fri Dec 4",
-      "pct": 23
+      "pct": 25
     }
   ],
   "bots": [
@@ -90,11 +90,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Fri Dec 4, 2026 · 1:01 PM ET",
-      "lastSort": "2026-12-04T13:01:30-05:00",
+      "lastEt": "Fri Dec 4, 2026 · 1:26 PM ET",
+      "lastSort": "2026-12-04T13:26:29-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 31,
+      "share": 32,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -133,7 +133,7 @@
       "lastSort": "2026-11-15T19:15:15-05:00",
       "work": "Silver-bullet chart markup on a voice call; eval report still blocked on Lucid/TradePath",
       "needs": "Lucid sign-in + TradePath Terms",
-      "share": 10,
+      "share": 11,
       "routines": [
         "ChartingLens lesson + quiz",
         "Study bites",
@@ -244,7 +244,7 @@
       "lastSort": "2026-11-14T12:12:09-05:00",
       "work": "Flagged a new credit-file alert and asked for a look at the details",
       "needs": "Review the credit-file alert",
-      "share": 7,
+      "share": 6,
       "routines": [
         "Daily finance debrief",
         "Charge watch"
