@@ -1,6 +1,6 @@
 {
-  "syncedAt": "2026-12-05T13:28:04-05:00",
-  "syncedAtEt": "Sat Dec 5, 2026 · 1:28 PM ET",
+  "syncedAt": "2026-12-05T13:57:31-05:00",
+  "syncedAtEt": "Sat Dec 5, 2026 · 1:57 PM ET",
   "kpis": {
     "weeklyUsedPct": 8.5,
     "resetEt": "Mon Dec 7 · 6:33 PM ET",
@@ -39,7 +39,7 @@
     },
     {
       "name": "Móvè",
-      "share": 25
+      "share": 24
     },
     {
       "name": "MILO",
@@ -69,11 +69,11 @@
   "dayShare": [
     {
       "day": "Tue Dec 1",
-      "pct": 17
+      "pct": 16
     },
     {
       "day": "Wed Dec 2",
-      "pct": 24
+      "pct": 25
     },
     {
       "day": "Thu Dec 3",
@@ -94,8 +94,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Sat Dec 5, 2026 · 1:28 PM ET",
-      "lastSort": "2026-12-05T13:28:04-05:00",
+      "lastEt": "Sat Dec 5, 2026 · 1:57 PM ET",
+      "lastSort": "2026-12-05T13:57:31-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 34,
@@ -171,7 +171,7 @@
       "lastSort": 1814,
       "work": "Work email debrief; new website quotes; booking follow-ups",
       "needs": "Draft approvals for pending client replies",
-      "share": 25,
+      "share": 24,
       "routines": [
         "Client/business/capital email debrief (~25/wk)"
       ],
