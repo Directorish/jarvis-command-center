@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-05T13:05:05-05:00",
-  "syncedAtEt": "Sat Dec 5, 2026 · 1:05 PM ET",
+  "syncedAt": "2026-12-05T13:28:04-05:00",
+  "syncedAtEt": "Sat Dec 5, 2026 · 1:28 PM ET",
   "kpis": {
-    "weeklyUsedPct": 8.4,
+    "weeklyUsedPct": 8.5,
     "resetEt": "Mon Dec 7 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -35,7 +35,7 @@
   "usageTop": [
     {
       "name": "J.A.R.V.I.S",
-      "share": 33
+      "share": 34
     },
     {
       "name": "Móvè",
@@ -73,7 +73,7 @@
     },
     {
       "day": "Wed Dec 2",
-      "pct": 25
+      "pct": 24
     },
     {
       "day": "Thu Dec 3",
@@ -85,7 +85,7 @@
     },
     {
       "day": "Sat Dec 5",
-      "pct": 11
+      "pct": 12
     }
   ],
   "bots": [
@@ -94,11 +94,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Sat Dec 5, 2026 · 1:05 PM ET",
-      "lastSort": "2026-12-05T13:05:05-05:00",
+      "lastEt": "Sat Dec 5, 2026 · 1:28 PM ET",
+      "lastSort": "2026-12-05T13:28:04-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 33,
+      "share": 34,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
