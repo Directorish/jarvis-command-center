@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-05T04:59:26-05:00",
-  "syncedAtEt": "Sat Dec 5, 2026 · 4:59 AM ET",
+  "syncedAt": "2026-12-05T05:32:43-05:00",
+  "syncedAtEt": "Sat Dec 5, 2026 · 5:32 AM ET",
   "kpis": {
-    "weeklyUsedPct": 7.6,
+    "weeklyUsedPct": 7.7,
     "resetEt": "Mon Dec 7 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -50,11 +50,11 @@
       "share": 10
     },
     {
-      "name": "ERICH",
+      "name": "JasonX",
       "share": 6
     },
     {
-      "name": "JasonX",
+      "name": "ERICH",
       "share": 6
     },
     {
@@ -77,7 +77,7 @@
     },
     {
       "day": "Thu Dec 3",
-      "pct": 25
+      "pct": 24
     },
     {
       "day": "Fri Dec 4",
@@ -85,7 +85,7 @@
     },
     {
       "day": "Sat Dec 5",
-      "pct": 2
+      "pct": 3
     }
   ],
   "bots": [
@@ -94,8 +94,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Sat Dec 5, 2026 · 4:59 AM ET",
-      "lastSort": "2026-12-05T04:59:26-05:00",
+      "lastEt": "Sat Dec 5, 2026 · 5:32 AM ET",
+      "lastSort": "2026-12-05T05:32:43-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 32,
