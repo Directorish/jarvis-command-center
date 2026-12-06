@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-06T05:29:16-05:00",
-  "syncedAtEt": "Sun Dec 6, 2026 · 5:29 AM ET",
+  "syncedAt": "2026-12-06T06:02:46-05:00",
+  "syncedAtEt": "Sun Dec 6, 2026 · 6:02 AM ET",
   "kpis": {
-    "weeklyUsedPct": 8.7,
+    "weeklyUsedPct": 8.8,
     "resetEt": "Mon Dec 7 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -39,7 +39,7 @@
     },
     {
       "name": "Móvè",
-      "share": 24
+      "share": 23
     },
     {
       "name": "MILO",
@@ -50,11 +50,11 @@
       "share": 10
     },
     {
-      "name": "ERICH",
-      "share": 6
+      "name": "JasonX",
+      "share": 7
     },
     {
-      "name": "JasonX",
+      "name": "ERICH",
       "share": 6
     },
     {
@@ -81,7 +81,7 @@
     },
     {
       "day": "Fri Dec 4",
-      "pct": 22
+      "pct": 21
     },
     {
       "day": "Sat Dec 5",
@@ -89,7 +89,7 @@
     },
     {
       "day": "Sun Dec 6",
-      "pct": 3
+      "pct": 4
     }
   ],
   "bots": [
@@ -98,8 +98,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Sun Dec 6, 2026 · 5:29 AM ET",
-      "lastSort": "2026-12-06T05:29:16-05:00",
+      "lastEt": "Sun Dec 6, 2026 · 6:02 AM ET",
+      "lastSort": "2026-12-06T06:02:46-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 35,
@@ -175,7 +175,7 @@
       "lastSort": 1814,
       "work": "Work email debrief; new website quotes; booking follow-ups",
       "needs": "Draft approvals for pending client replies",
-      "share": 24,
+      "share": 23,
       "routines": [
         "Client/business/capital email debrief (~25/wk)"
       ],
@@ -221,7 +221,7 @@
       "lastSort": "2026-11-18T05:25:00-05:00",
       "work": "Week 1 Day 3 chest + abs card sent",
       "needs": "—",
-      "share": 6,
+      "share": 7,
       "routines": [
         "5:30 AM workout check-in",
         "Post-workout log check"
