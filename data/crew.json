@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-05T20:57:27-05:00",
-  "syncedAtEt": "Sat Dec 5, 2026 · 8:57 PM ET",
+  "syncedAt": "2026-12-05T21:26:14-05:00",
+  "syncedAtEt": "Sat Dec 5, 2026 · 9:26 PM ET",
   "kpis": {
-    "weeklyUsedPct": 8.6,
+    "weeklyUsedPct": 8.7,
     "resetEt": "Mon Dec 7 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -43,7 +43,7 @@
     },
     {
       "name": "MILO",
-      "share": 10
+      "share": 11
     },
     {
       "name": "ICT TradeBOT",
@@ -63,7 +63,7 @@
     },
     {
       "name": "Myers",
-      "share": 4
+      "share": 3
     }
   ],
   "dayShare": [
@@ -81,11 +81,15 @@
     },
     {
       "day": "Fri Dec 4",
-      "pct": 24
+      "pct": 23
     },
     {
       "day": "Sat Dec 5",
-      "pct": 13
+      "pct": 12
+    },
+    {
+      "day": "Sun Dec 6",
+      "pct": 2
     }
   ],
   "bots": [
@@ -94,8 +98,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Sat Dec 5, 2026 · 8:57 PM ET",
-      "lastSort": "2026-12-05T20:57:27-05:00",
+      "lastEt": "Sat Dec 5, 2026 · 9:26 PM ET",
+      "lastSort": "2026-12-05T21:26:14-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 35,
@@ -186,7 +190,7 @@
       "lastSort": "2026-11-14T21:07:58-05:00",
       "work": "Saturday nightly check-in sent; streaks awaiting reply",
       "needs": "Reply to nightly check-in",
-      "share": 10,
+      "share": 11,
       "routines": [
         "Morning life brief",
         "Nightly check-in"
@@ -264,7 +268,7 @@
       "lastSort": 937,
       "work": "Last readable: movie recommendation card",
       "needs": "—",
-      "share": 4,
+      "share": 3,
       "routines": [],
       "group": "other"
     },
