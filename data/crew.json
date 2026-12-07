@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-07T12:02:25-05:00",
-  "syncedAtEt": "Mon Dec 7, 2026 · 12:02 PM ET",
+  "syncedAt": "2026-12-07T12:29:15-05:00",
+  "syncedAtEt": "Mon Dec 7, 2026 · 12:29 PM ET",
   "kpis": {
-    "weeklyUsedPct": 11.3,
+    "weeklyUsedPct": 11.4,
     "resetEt": "Mon Dec 7 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -102,8 +102,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Mon Dec 7, 2026 · 12:02 PM ET",
-      "lastSort": "2026-12-07T12:02:25-05:00",
+      "lastEt": "Mon Dec 7, 2026 · 12:29 PM ET",
+      "lastSort": "2026-12-07T12:29:15-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 37,
