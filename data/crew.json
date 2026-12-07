@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-06T21:01:01-05:00",
-  "syncedAtEt": "Sun Dec 6, 2026 · 9:01 PM ET",
+  "syncedAt": "2026-12-06T21:31:26-05:00",
+  "syncedAtEt": "Sun Dec 6, 2026 · 9:31 PM ET",
   "kpis": {
-    "weeklyUsedPct": 9.9,
+    "weeklyUsedPct": 10,
     "resetEt": "Mon Dec 7 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -35,7 +35,7 @@
   "usageTop": [
     {
       "name": "J.A.R.V.I.S",
-      "share": 39
+      "share": 38
     },
     {
       "name": "Móvè",
@@ -43,11 +43,11 @@
     },
     {
       "name": "MILO",
-      "share": 11
+      "share": 13
     },
     {
       "name": "ICT TradeBOT",
-      "share": 9
+      "share": 8
     },
     {
       "name": "JasonX",
@@ -77,7 +77,7 @@
     },
     {
       "day": "Thu Dec 3",
-      "pct": 21
+      "pct": 20
     },
     {
       "day": "Fri Dec 4",
@@ -90,6 +90,10 @@
     {
       "day": "Sun Dec 6",
       "pct": 12
+    },
+    {
+      "day": "Mon Dec 7",
+      "pct": 1
     }
   ],
   "bots": [
@@ -98,11 +102,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Sun Dec 6, 2026 · 9:01 PM ET",
-      "lastSort": "2026-12-06T21:01:01-05:00",
+      "lastEt": "Sun Dec 6, 2026 · 9:31 PM ET",
+      "lastSort": "2026-12-06T21:31:26-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 39,
+      "share": 38,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -141,7 +145,7 @@
       "lastSort": "2026-11-15T19:15:15-05:00",
       "work": "Silver-bullet chart markup on a voice call; eval report still blocked on Lucid/TradePath",
       "needs": "Lucid sign-in + TradePath Terms",
-      "share": 9,
+      "share": 8,
       "routines": [
         "ChartingLens lesson + quiz",
         "Study bites",
@@ -190,7 +194,7 @@
       "lastSort": "2026-11-14T21:07:58-05:00",
       "work": "Saturday nightly check-in sent; streaks awaiting reply",
       "needs": "Reply to nightly check-in",
-      "share": 11,
+      "share": 13,
       "routines": [
         "Morning life brief",
         "Nightly check-in"
