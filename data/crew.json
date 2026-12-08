@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-08T07:28:18-05:00",
-  "syncedAtEt": "Tue Dec 8, 2026 · 7:28 AM ET",
+  "syncedAt": "2026-12-08T07:56:18-05:00",
+  "syncedAtEt": "Tue Dec 8, 2026 · 7:56 AM ET",
   "kpis": {
-    "weeklyUsedPct": 3.7,
+    "weeklyUsedPct": 3.9,
     "resetEt": "Mon Dec 14 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -35,11 +35,11 @@
   "usageTop": [
     {
       "name": "Rick",
-      "share": 22
+      "share": 21
     },
     {
       "name": "MILO",
-      "share": 8
+      "share": 12
     },
     {
       "name": "JasonX",
@@ -70,8 +70,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Tue Dec 8, 2026 · 7:28 AM ET",
-      "lastSort": "2026-12-08T07:28:18-05:00",
+      "lastEt": "Tue Dec 8, 2026 · 7:56 AM ET",
+      "lastSort": "2026-12-08T07:56:18-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 5,
@@ -162,7 +162,7 @@
       "lastSort": "2026-11-14T21:07:58-05:00",
       "work": "Saturday nightly check-in sent; streaks awaiting reply",
       "needs": "Reply to nightly check-in",
-      "share": 8,
+      "share": 12,
       "routines": [
         "Morning life brief",
         "Nightly check-in"
@@ -209,7 +209,7 @@
       "lastSort": "2026-11-17T07:21:41-05:00",
       "work": "Morning rental check — flagged new and changed listings",
       "needs": "—",
-      "share": 22,
+      "share": 21,
       "routines": [
         "Morning rental listing check"
       ],
