@@ -1,6 +1,6 @@
 {
-  "syncedAt": "2026-12-08T06:29:20-05:00",
-  "syncedAtEt": "Tue Dec 8, 2026 · 6:29 AM ET",
+  "syncedAt": "2026-12-08T07:05:00-05:00",
+  "syncedAtEt": "Tue Dec 8, 2026 · 7:05 AM ET",
   "kpis": {
     "weeklyUsedPct": 2.9,
     "resetEt": "Mon Dec 14 · 6:33 PM ET",
@@ -43,7 +43,7 @@
     },
     {
       "name": "J.A.R.V.I.S",
-      "share": 6
+      "share": 7
     },
     {
       "name": "ICT TradeBOT",
@@ -66,11 +66,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Tue Dec 8, 2026 · 6:29 AM ET",
-      "lastSort": "2026-12-08T06:29:20-05:00",
+      "lastEt": "Tue Dec 8, 2026 · 7:05 AM ET",
+      "lastSort": "2026-12-08T07:05:00-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 6,
+      "share": 7,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
