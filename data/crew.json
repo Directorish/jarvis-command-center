@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-07T20:56:00-05:00",
-  "syncedAtEt": "Mon Dec 7, 2026 · 8:56 PM ET",
+  "syncedAt": "2026-12-07T21:33:41-05:00",
+  "syncedAtEt": "Mon Dec 7, 2026 · 9:33 PM ET",
   "kpis": {
-    "weeklyUsedPct": 0.3,
+    "weeklyUsedPct": 1.3,
     "resetEt": "Mon Dec 14 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -34,18 +34,22 @@
   ],
   "usageTop": [
     {
+      "name": "MILO",
+      "share": 18
+    },
+    {
       "name": "J.A.R.V.I.S",
-      "share": 27
+      "share": 12
+    },
+    {
+      "name": "ICT TradeBOT",
+      "share": 8
     }
   ],
   "dayShare": [
     {
       "day": "Tue Dec 8",
-      "pct": 99
-    },
-    {
-      "day": "Mon Dec 7",
-      "pct": 1
+      "pct": 100
     }
   ],
   "bots": [
@@ -54,11 +58,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Mon Dec 7, 2026 · 8:56 PM ET",
-      "lastSort": "2026-12-07T20:56:00-05:00",
+      "lastEt": "Mon Dec 7, 2026 · 9:33 PM ET",
+      "lastSort": "2026-12-07T21:33:41-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 27,
+      "share": 12,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -97,7 +101,7 @@
       "lastSort": "2026-11-15T19:15:15-05:00",
       "work": "Silver-bullet chart markup on a voice call; eval report still blocked on Lucid/TradePath",
       "needs": "Lucid sign-in + TradePath Terms",
-      "share": 0,
+      "share": 8,
       "routines": [
         "ChartingLens lesson + quiz",
         "Study bites",
@@ -146,7 +150,7 @@
       "lastSort": "2026-11-14T21:07:58-05:00",
       "work": "Saturday nightly check-in sent; streaks awaiting reply",
       "needs": "Reply to nightly check-in",
-      "share": 0,
+      "share": 18,
       "routines": [
         "Morning life brief",
         "Nightly check-in"
