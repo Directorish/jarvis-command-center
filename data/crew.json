@@ -1,6 +1,6 @@
 {
-  "syncedAt": "2026-12-08T13:01:56-05:00",
-  "syncedAtEt": "Tue Dec 8, 2026 · 1:01 PM ET",
+  "syncedAt": "2026-12-08T13:25:55-05:00",
+  "syncedAtEt": "Tue Dec 8, 2026 · 1:25 PM ET",
   "kpis": {
     "weeklyUsedPct": 5.7,
     "resetEt": "Mon Dec 14 · 6:33 PM ET",
@@ -35,7 +35,7 @@
   "usageTop": [
     {
       "name": "J.A.R.V.I.S",
-      "share": 27
+      "share": 28
     },
     {
       "name": "Rick",
@@ -74,11 +74,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Tue Dec 8, 2026 · 1:01 PM ET",
-      "lastSort": "2026-12-08T13:01:56-05:00",
+      "lastEt": "Tue Dec 8, 2026 · 1:25 PM ET",
+      "lastSort": "2026-12-08T13:25:55-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 27,
+      "share": 28,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
