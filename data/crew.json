@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-08T05:00:53-05:00",
-  "syncedAtEt": "Tue Dec 8, 2026 · 5:00 AM ET",
+  "syncedAt": "2026-12-08T05:31:40-05:00",
+  "syncedAtEt": "Tue Dec 8, 2026 · 5:31 AM ET",
   "kpis": {
-    "weeklyUsedPct": 2.7,
+    "weeklyUsedPct": 2.8,
     "resetEt": "Mon Dec 14 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -34,12 +34,16 @@
   ],
   "usageTop": [
     {
-      "name": "MILO",
+      "name": "JasonX",
       "share": 8
     },
     {
-      "name": "J.A.R.V.I.S",
+      "name": "MILO",
       "share": 7
+    },
+    {
+      "name": "J.A.R.V.I.S",
+      "share": 6
     },
     {
       "name": "ICT TradeBOT",
@@ -58,11 +62,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Tue Dec 8, 2026 · 5:00 AM ET",
-      "lastSort": "2026-12-08T05:00:53-05:00",
+      "lastEt": "Tue Dec 8, 2026 · 5:31 AM ET",
+      "lastSort": "2026-12-08T05:31:40-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 7,
+      "share": 6,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -150,7 +154,7 @@
       "lastSort": "2026-11-14T21:07:58-05:00",
       "work": "Saturday nightly check-in sent; streaks awaiting reply",
       "needs": "Reply to nightly check-in",
-      "share": 8,
+      "share": 7,
       "routines": [
         "Morning life brief",
         "Nightly check-in"
@@ -181,7 +185,7 @@
       "lastSort": "2026-11-18T05:25:00-05:00",
       "work": "Week 1 Day 3 chest + abs card sent",
       "needs": "—",
-      "share": 0,
+      "share": 8,
       "routines": [
         "5:30 AM workout check-in",
         "Post-workout log check"
