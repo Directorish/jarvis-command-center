@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-09T17:31:51-05:00",
-  "syncedAtEt": "Wed Dec 9, 2026 · 5:31 PM ET",
+  "syncedAt": "2026-12-09T17:58:54-05:00",
+  "syncedAtEt": "Wed Dec 9, 2026 · 5:58 PM ET",
   "kpis": {
-    "weeklyUsedPct": 9.2,
+    "weeklyUsedPct": 9.3,
     "resetEt": "Mon Dec 14 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -51,7 +51,7 @@
     },
     {
       "name": "Móvè",
-      "share": 5
+      "share": 6
     },
     {
       "name": "ERICH",
@@ -65,11 +65,11 @@
   "dayShare": [
     {
       "day": "Tue Dec 8",
-      "pct": 59
+      "pct": 57
     },
     {
       "day": "Wed Dec 9",
-      "pct": 41
+      "pct": 43
     }
   ],
   "bots": [
@@ -78,8 +78,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Wed Dec 9, 2026 · 5:31 PM ET",
-      "lastSort": "2026-12-09T17:31:51-05:00",
+      "lastEt": "Wed Dec 9, 2026 · 5:58 PM ET",
+      "lastSort": "2026-12-09T17:58:54-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 34,
@@ -155,7 +155,7 @@
       "lastSort": 1814,
       "work": "Work email debrief; new website quotes; booking follow-ups",
       "needs": "Draft approvals for pending client replies",
-      "share": 5,
+      "share": 6,
       "routines": [
         "Client/business/capital email debrief (~25/wk)"
       ],
