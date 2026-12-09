@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-09T09:56:49-05:00",
-  "syncedAtEt": "Wed Dec 9, 2026 · 9:56 AM ET",
+  "syncedAt": "2026-12-09T10:27:13-05:00",
+  "syncedAtEt": "Wed Dec 9, 2026 · 10:27 AM ET",
   "kpis": {
-    "weeklyUsedPct": 8.7,
+    "weeklyUsedPct": 8.8,
     "resetEt": "Mon Dec 14 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -35,7 +35,7 @@
   "usageTop": [
     {
       "name": "J.A.R.V.I.S",
-      "share": 33
+      "share": 34
     },
     {
       "name": "Rick",
@@ -51,7 +51,7 @@
     },
     {
       "name": "ERICH",
-      "share": 5
+      "share": 4
     },
     {
       "name": "Móvè",
@@ -59,17 +59,17 @@
     },
     {
       "name": "ICT TradeBOT",
-      "share": 1
+      "share": 2
     }
   ],
   "dayShare": [
     {
       "day": "Tue Dec 8",
-      "pct": 62
+      "pct": 61
     },
     {
       "day": "Wed Dec 9",
-      "pct": 38
+      "pct": 39
     }
   ],
   "bots": [
@@ -78,11 +78,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Wed Dec 9, 2026 · 9:56 AM ET",
-      "lastSort": "2026-12-09T09:56:49-05:00",
+      "lastEt": "Wed Dec 9, 2026 · 10:27 AM ET",
+      "lastSort": "2026-12-09T10:27:13-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 33,
+      "share": 34,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -121,7 +121,7 @@
       "lastSort": "2026-11-15T19:15:15-05:00",
       "work": "Silver-bullet chart markup on a voice call; eval report still blocked on Lucid/TradePath",
       "needs": "Lucid sign-in + TradePath Terms",
-      "share": 1,
+      "share": 2,
       "routines": [
         "ChartingLens lesson + quiz",
         "Study bites",
@@ -232,7 +232,7 @@
       "lastSort": "2026-11-14T12:12:09-05:00",
       "work": "Flagged a new credit-file alert and asked for a look at the details",
       "needs": "Review the credit-file alert",
-      "share": 5,
+      "share": 4,
       "routines": [
         "Daily finance debrief",
         "Charge watch"
