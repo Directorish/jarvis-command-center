@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-10T07:01:43-05:00",
-  "syncedAtEt": "Thu Dec 10, 2026 · 7:01 AM ET",
+  "syncedAt": "2026-12-10T07:25:34-05:00",
+  "syncedAtEt": "Thu Dec 10, 2026 · 7:25 AM ET",
   "kpis": {
-    "weeklyUsedPct": 10,
+    "weeklyUsedPct": 10.3,
     "resetEt": "Mon Dec 14 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -35,7 +35,7 @@
   "usageTop": [
     {
       "name": "J.A.R.V.I.S",
-      "share": 33
+      "share": 32
     },
     {
       "name": "Rick",
@@ -43,7 +43,7 @@
     },
     {
       "name": "MILO",
-      "share": 11
+      "share": 13
     },
     {
       "name": "Móvè",
@@ -51,7 +51,7 @@
     },
     {
       "name": "JasonX",
-      "share": 7
+      "share": 6
     },
     {
       "name": "ERICH",
@@ -65,15 +65,15 @@
   "dayShare": [
     {
       "day": "Tue Dec 8",
-      "pct": 54
+      "pct": 55
     },
     {
       "day": "Wed Dec 9",
-      "pct": 40
+      "pct": 38
     },
     {
       "day": "Thu Dec 10",
-      "pct": 6
+      "pct": 7
     }
   ],
   "bots": [
@@ -82,11 +82,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Thu Dec 10, 2026 · 7:01 AM ET",
-      "lastSort": "2026-12-10T07:01:43-05:00",
+      "lastEt": "Thu Dec 10, 2026 · 7:25 AM ET",
+      "lastSort": "2026-12-10T07:25:34-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 33,
+      "share": 32,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -174,7 +174,7 @@
       "lastSort": "2026-11-14T21:07:58-05:00",
       "work": "Saturday nightly check-in sent; streaks awaiting reply",
       "needs": "Reply to nightly check-in",
-      "share": 11,
+      "share": 13,
       "routines": [
         "Morning life brief",
         "Nightly check-in"
@@ -205,7 +205,7 @@
       "lastSort": "2026-11-18T05:25:00-05:00",
       "work": "Week 1 Day 3 chest + abs card sent",
       "needs": "—",
-      "share": 7,
+      "share": 6,
       "routines": [
         "5:30 AM workout check-in",
         "Post-workout log check"
