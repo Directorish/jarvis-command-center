@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-10T11:29:36-05:00",
-  "syncedAtEt": "Thu Dec 10, 2026 · 11:29 AM ET",
+  "syncedAt": "2026-12-10T12:04:06-05:00",
+  "syncedAtEt": "Thu Dec 10, 2026 · 12:04 PM ET",
   "kpis": {
-    "weeklyUsedPct": 11,
+    "weeklyUsedPct": 11.1,
     "resetEt": "Mon Dec 14 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -55,7 +55,7 @@
     },
     {
       "name": "ERICH",
-      "share": 4
+      "share": 5
     },
     {
       "name": "ICT TradeBOT",
@@ -65,11 +65,11 @@
   "dayShare": [
     {
       "day": "Tue Dec 8",
-      "pct": 51
+      "pct": 50
     },
     {
       "day": "Wed Dec 9",
-      "pct": 36
+      "pct": 37
     },
     {
       "day": "Thu Dec 10",
@@ -82,8 +82,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Thu Dec 10, 2026 · 11:29 AM ET",
-      "lastSort": "2026-12-10T11:29:36-05:00",
+      "lastEt": "Thu Dec 10, 2026 · 12:04 PM ET",
+      "lastSort": "2026-12-10T12:04:06-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 33,
@@ -236,7 +236,7 @@
       "lastSort": "2026-11-14T12:12:09-05:00",
       "work": "Flagged a new credit-file alert and asked for a look at the details",
       "needs": "Review the credit-file alert",
-      "share": 4,
+      "share": 5,
       "routines": [
         "Daily finance debrief",
         "Charge watch"
