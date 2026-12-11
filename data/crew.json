@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-11T07:26:51-05:00",
-  "syncedAtEt": "Fri Dec 11, 2026 · 7:26 AM ET",
+  "syncedAt": "2026-12-11T08:01:09-05:00",
+  "syncedAtEt": "Fri Dec 11, 2026 · 8:01 AM ET",
   "kpis": {
-    "weeklyUsedPct": 12.6,
+    "weeklyUsedPct": 12.9,
     "resetEt": "Mon Dec 14 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -43,7 +43,7 @@
     },
     {
       "name": "MILO",
-      "share": 12
+      "share": 13
     },
     {
       "name": "Móvè",
@@ -51,7 +51,7 @@
     },
     {
       "name": "JasonX",
-      "share": 7
+      "share": 6
     },
     {
       "name": "ERICH",
@@ -69,11 +69,11 @@
   "dayShare": [
     {
       "day": "Tue Dec 8",
-      "pct": 46
+      "pct": 44
     },
     {
       "day": "Wed Dec 9",
-      "pct": 32
+      "pct": 29
     },
     {
       "day": "Thu Dec 10",
@@ -81,7 +81,7 @@
     },
     {
       "day": "Fri Dec 11",
-      "pct": 4
+      "pct": 9
     }
   ],
   "bots": [
@@ -90,8 +90,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Fri Dec 11, 2026 · 7:26 AM ET",
-      "lastSort": "2026-12-11T07:26:51-05:00",
+      "lastEt": "Fri Dec 11, 2026 · 8:01 AM ET",
+      "lastSort": "2026-12-11T08:01:09-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 30,
@@ -182,7 +182,7 @@
       "lastSort": "2026-11-14T21:07:58-05:00",
       "work": "Saturday nightly check-in sent; streaks awaiting reply",
       "needs": "Reply to nightly check-in",
-      "share": 12,
+      "share": 13,
       "routines": [
         "Morning life brief",
         "Nightly check-in"
@@ -213,7 +213,7 @@
       "lastSort": "2026-11-18T05:25:00-05:00",
       "work": "Week 1 Day 3 chest + abs card sent",
       "needs": "—",
-      "share": 7,
+      "share": 6,
       "routines": [
         "5:30 AM workout check-in",
         "Post-workout log check"
