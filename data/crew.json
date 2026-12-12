@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-11T20:55:57-05:00",
-  "syncedAtEt": "Fri Dec 11, 2026 · 8:55 PM ET",
+  "syncedAt": "2026-12-11T21:26:37-05:00",
+  "syncedAtEt": "Fri Dec 11, 2026 · 9:26 PM ET",
   "kpis": {
-    "weeklyUsedPct": 14.1,
+    "weeklyUsedPct": 14.3,
     "resetEt": "Mon Dec 14 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -42,12 +42,12 @@
       "share": 14
     },
     {
-      "name": "Móvè",
+      "name": "MILO",
       "share": 13
     },
     {
-      "name": "MILO",
-      "share": 12
+      "name": "Móvè",
+      "share": 13
     },
     {
       "name": "JasonX",
@@ -55,7 +55,7 @@
     },
     {
       "name": "ERICH",
-      "share": 6
+      "share": 5
     },
     {
       "name": "Myers",
@@ -69,7 +69,7 @@
   "dayShare": [
     {
       "day": "Tue Dec 8",
-      "pct": 40
+      "pct": 39
     },
     {
       "day": "Wed Dec 9",
@@ -77,11 +77,15 @@
     },
     {
       "day": "Thu Dec 10",
-      "pct": 17
+      "pct": 16
     },
     {
       "day": "Fri Dec 11",
-      "pct": 16
+      "pct": 17
+    },
+    {
+      "day": "Sat Dec 12",
+      "pct": 1
     }
   ],
   "bots": [
@@ -90,8 +94,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Fri Dec 11, 2026 · 8:55 PM ET",
-      "lastSort": "2026-12-11T20:55:57-05:00",
+      "lastEt": "Fri Dec 11, 2026 · 9:26 PM ET",
+      "lastSort": "2026-12-11T21:26:37-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 32,
@@ -182,7 +186,7 @@
       "lastSort": "2026-11-14T21:07:58-05:00",
       "work": "Saturday nightly check-in sent; streaks awaiting reply",
       "needs": "Reply to nightly check-in",
-      "share": 12,
+      "share": 13,
       "routines": [
         "Morning life brief",
         "Nightly check-in"
@@ -244,7 +248,7 @@
       "lastSort": "2026-11-14T12:12:09-05:00",
       "work": "Flagged a new credit-file alert and asked for a look at the details",
       "needs": "Review the credit-file alert",
-      "share": 6,
+      "share": 5,
       "routines": [
         "Daily finance debrief",
         "Charge watch"
