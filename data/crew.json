@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-12T07:56:38-05:00",
-  "syncedAtEt": "Sat Dec 12, 2026 · 7:56 AM ET",
+  "syncedAt": "2026-12-12T08:33:03-05:00",
+  "syncedAtEt": "Sat Dec 12, 2026 · 8:33 AM ET",
   "kpis": {
-    "weeklyUsedPct": 15.7,
+    "weeklyUsedPct": 15.8,
     "resetEt": "Mon Dec 14 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -35,7 +35,7 @@
   "usageTop": [
     {
       "name": "J.A.R.V.I.S",
-      "share": 30
+      "share": 31
     },
     {
       "name": "Rick",
@@ -47,7 +47,7 @@
     },
     {
       "name": "Móvè",
-      "share": 12
+      "share": 11
     },
     {
       "name": "JasonX",
@@ -73,7 +73,7 @@
   "dayShare": [
     {
       "day": "Tue Dec 8",
-      "pct": 37
+      "pct": 36
     },
     {
       "day": "Wed Dec 9",
@@ -89,7 +89,7 @@
     },
     {
       "day": "Sat Dec 12",
-      "pct": 9
+      "pct": 10
     }
   ],
   "bots": [
@@ -98,11 +98,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Sat Dec 12, 2026 · 7:56 AM ET",
-      "lastSort": "2026-12-12T07:56:38-05:00",
+      "lastEt": "Sat Dec 12, 2026 · 8:33 AM ET",
+      "lastSort": "2026-12-12T08:33:03-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 30,
+      "share": 31,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -175,7 +175,7 @@
       "lastSort": 1814,
       "work": "Work email debrief; new website quotes; booking follow-ups",
       "needs": "Draft approvals for pending client replies",
-      "share": 12,
+      "share": 11,
       "routines": [
         "Client/business/capital email debrief (~25/wk)"
       ],
