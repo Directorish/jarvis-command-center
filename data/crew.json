@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-12T13:02:06-05:00",
-  "syncedAtEt": "Sat Dec 12, 2026 · 1:02 PM ET",
+  "syncedAt": "2026-12-12T13:34:23-05:00",
+  "syncedAtEt": "Sat Dec 12, 2026 · 1:34 PM ET",
   "kpis": {
-    "weeklyUsedPct": 16,
+    "weeklyUsedPct": 16.1,
     "resetEt": "Mon Dec 14 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -35,7 +35,7 @@
   "usageTop": [
     {
       "name": "J.A.R.V.I.S",
-      "share": 31
+      "share": 32
     },
     {
       "name": "Rick",
@@ -59,7 +59,7 @@
     },
     {
       "name": "Myers",
-      "share": 2
+      "share": 1
     },
     {
       "name": "ICT TradeBOT",
@@ -73,7 +73,7 @@
   "dayShare": [
     {
       "day": "Tue Dec 8",
-      "pct": 35
+      "pct": 36
     },
     {
       "day": "Wed Dec 9",
@@ -81,7 +81,7 @@
     },
     {
       "day": "Thu Dec 10",
-      "pct": 14
+      "pct": 13
     },
     {
       "day": "Fri Dec 11",
@@ -98,11 +98,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Sat Dec 12, 2026 · 1:02 PM ET",
-      "lastSort": "2026-12-12T13:02:06-05:00",
+      "lastEt": "Sat Dec 12, 2026 · 1:34 PM ET",
+      "lastSort": "2026-12-12T13:34:23-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 31,
+      "share": 32,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -268,7 +268,7 @@
       "lastSort": 937,
       "work": "Last readable: movie recommendation card",
       "needs": "—",
-      "share": 2,
+      "share": 1,
       "routines": [],
       "group": "other"
     },
