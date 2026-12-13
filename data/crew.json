@@ -1,6 +1,6 @@
 {
-  "syncedAt": "2026-12-13T03:34:29-05:00",
-  "syncedAtEt": "Sun Dec 13, 2026 · 3:34 AM ET",
+  "syncedAt": "2026-12-13T03:59:51-05:00",
+  "syncedAtEt": "Sun Dec 13, 2026 · 3:59 AM ET",
   "kpis": {
     "weeklyUsedPct": 16.8,
     "resetEt": "Mon Dec 14 · 6:33 PM ET",
@@ -43,7 +43,7 @@
     },
     {
       "name": "MILO",
-      "share": 14
+      "share": 13
     },
     {
       "name": "Móvè",
@@ -63,7 +63,7 @@
     },
     {
       "name": "Myers",
-      "share": 1
+      "share": 2
     },
     {
       "name": "Salem",
@@ -81,11 +81,11 @@
     },
     {
       "day": "Thu Dec 10",
-      "pct": 13
+      "pct": 14
     },
     {
       "day": "Fri Dec 11",
-      "pct": 14
+      "pct": 13
     },
     {
       "day": "Sat Dec 12",
@@ -102,8 +102,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Sun Dec 13, 2026 · 3:34 AM ET",
-      "lastSort": "2026-12-13T03:34:29-05:00",
+      "lastEt": "Sun Dec 13, 2026 · 3:59 AM ET",
+      "lastSort": "2026-12-13T03:59:51-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 31,
@@ -194,7 +194,7 @@
       "lastSort": "2026-11-14T21:07:58-05:00",
       "work": "Saturday nightly check-in sent; streaks awaiting reply",
       "needs": "Reply to nightly check-in",
-      "share": 14,
+      "share": 13,
       "routines": [
         "Morning life brief",
         "Nightly check-in"
@@ -272,7 +272,7 @@
       "lastSort": 937,
       "work": "Last readable: movie recommendation card",
       "needs": "—",
-      "share": 1,
+      "share": 2,
       "routines": [],
       "group": "other"
     },
