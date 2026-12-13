@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-13T12:57:14-05:00",
-  "syncedAtEt": "Sun Dec 13, 2026 · 12:57 PM ET",
+  "syncedAt": "2026-12-13T13:28:52-05:00",
+  "syncedAtEt": "Sun Dec 13, 2026 · 1:28 PM ET",
   "kpis": {
-    "weeklyUsedPct": 17.7,
+    "weeklyUsedPct": 17.8,
     "resetEt": "Mon Dec 14 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -39,7 +39,7 @@
     },
     {
       "name": "Rick",
-      "share": 17
+      "share": 16
     },
     {
       "name": "MILO",
@@ -55,7 +55,7 @@
     },
     {
       "name": "ERICH",
-      "share": 4
+      "share": 5
     },
     {
       "name": "ICT TradeBOT",
@@ -102,8 +102,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Sun Dec 13, 2026 · 12:57 PM ET",
-      "lastSort": "2026-12-13T12:57:14-05:00",
+      "lastEt": "Sun Dec 13, 2026 · 1:28 PM ET",
+      "lastSort": "2026-12-13T13:28:52-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 32,
@@ -241,7 +241,7 @@
       "lastSort": "2026-11-17T07:21:41-05:00",
       "work": "Morning rental check — flagged new and changed listings",
       "needs": "—",
-      "share": 17,
+      "share": 16,
       "routines": [
         "Morning rental listing check"
       ],
@@ -256,7 +256,7 @@
       "lastSort": "2026-11-14T12:12:09-05:00",
       "work": "Flagged a new credit-file alert and asked for a look at the details",
       "needs": "Review the credit-file alert",
-      "share": 4,
+      "share": 5,
       "routines": [
         "Daily finance debrief",
         "Charge watch"
