@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-14T01:59:01-05:00",
-  "syncedAtEt": "Mon Dec 14, 2026 · 1:59 AM ET",
+  "syncedAt": "2026-12-14T02:30:40-05:00",
+  "syncedAtEt": "Mon Dec 14, 2026 · 2:30 AM ET",
   "kpis": {
-    "weeklyUsedPct": 19.3,
+    "weeklyUsedPct": 20.4,
     "resetEt": "Mon Dec 14 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -39,15 +39,15 @@
     },
     {
       "name": "Rick",
-      "share": 16
+      "share": 15
     },
     {
       "name": "MILO",
-      "share": 14
+      "share": 15
     },
     {
       "name": "Móvè",
-      "share": 10
+      "share": 9
     },
     {
       "name": "JasonX",
@@ -55,7 +55,7 @@
     },
     {
       "name": "ERICH",
-      "share": 4
+      "share": 6
     },
     {
       "name": "ICT TradeBOT",
@@ -77,11 +77,11 @@
     },
     {
       "day": "Wed Dec 9",
-      "pct": 22
+      "pct": 20
     },
     {
       "day": "Thu Dec 10",
-      "pct": 12
+      "pct": 11
     },
     {
       "day": "Fri Dec 11",
@@ -97,7 +97,7 @@
     },
     {
       "day": "Mon Dec 14",
-      "pct": 3
+      "pct": 6
     }
   ],
   "bots": [
@@ -106,8 +106,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Mon Dec 14, 2026 · 1:59 AM ET",
-      "lastSort": "2026-12-14T01:59:01-05:00",
+      "lastEt": "Mon Dec 14, 2026 · 2:30 AM ET",
+      "lastSort": "2026-12-14T02:30:40-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 33,
@@ -183,7 +183,7 @@
       "lastSort": 1814,
       "work": "Work email debrief; new website quotes; booking follow-ups",
       "needs": "Draft approvals for pending client replies",
-      "share": 10,
+      "share": 9,
       "routines": [
         "Client/business/capital email debrief (~25/wk)"
       ],
@@ -198,7 +198,7 @@
       "lastSort": "2026-11-14T21:07:58-05:00",
       "work": "Saturday nightly check-in sent; streaks awaiting reply",
       "needs": "Reply to nightly check-in",
-      "share": 14,
+      "share": 15,
       "routines": [
         "Morning life brief",
         "Nightly check-in"
@@ -245,7 +245,7 @@
       "lastSort": "2026-11-17T07:21:41-05:00",
       "work": "Morning rental check — flagged new and changed listings",
       "needs": "—",
-      "share": 16,
+      "share": 15,
       "routines": [
         "Morning rental listing check"
       ],
@@ -260,7 +260,7 @@
       "lastSort": "2026-11-14T12:12:09-05:00",
       "work": "Flagged a new credit-file alert and asked for a look at the details",
       "needs": "Review the credit-file alert",
-      "share": 4,
+      "share": 6,
       "routines": [
         "Daily finance debrief",
         "Charge watch"
