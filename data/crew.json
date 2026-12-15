@@ -1,6 +1,6 @@
 {
-  "syncedAt": "2026-12-15T10:34:28-05:00",
-  "syncedAtEt": "Tue Dec 15, 2026 · 10:34 AM ET",
+  "syncedAt": "2026-12-15T11:00:48-05:00",
+  "syncedAtEt": "Tue Dec 15, 2026 · 11:00 AM ET",
   "kpis": {
     "weeklyUsedPct": 2.2,
     "resetEt": "Mon Dec 21 · 6:33 PM ET",
@@ -35,11 +35,11 @@
   "usageTop": [
     {
       "name": "J.A.R.V.I.S",
-      "share": 30
+      "share": 31
     },
     {
       "name": "Rick",
-      "share": 18
+      "share": 17
     },
     {
       "name": "JasonX",
@@ -74,11 +74,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Tue Dec 15, 2026 · 10:34 AM ET",
-      "lastSort": "2026-12-15T10:34:28-05:00",
+      "lastEt": "Tue Dec 15, 2026 · 11:00 AM ET",
+      "lastSort": "2026-12-15T11:00:48-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 30,
+      "share": 31,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -213,7 +213,7 @@
       "lastSort": "2026-11-17T07:21:41-05:00",
       "work": "Morning rental check — flagged new and changed listings",
       "needs": "—",
-      "share": 18,
+      "share": 17,
       "routines": [
         "Morning rental listing check"
       ],
