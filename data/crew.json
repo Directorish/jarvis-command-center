@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-15T10:00:03-05:00",
-  "syncedAtEt": "Tue Dec 15, 2026 · 10:00 AM ET",
+  "syncedAt": "2026-12-15T10:34:28-05:00",
+  "syncedAtEt": "Tue Dec 15, 2026 · 10:34 AM ET",
   "kpis": {
-    "weeklyUsedPct": 2,
+    "weeklyUsedPct": 2.2,
     "resetEt": "Mon Dec 21 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -35,23 +35,23 @@
   "usageTop": [
     {
       "name": "J.A.R.V.I.S",
-      "share": 23
+      "share": 30
     },
     {
       "name": "Rick",
-      "share": 20
+      "share": 18
     },
     {
       "name": "JasonX",
-      "share": 15
+      "share": 14
     },
     {
       "name": "MILO",
-      "share": 12
+      "share": 11
     },
     {
       "name": "ERICH",
-      "share": 7
+      "share": 6
     },
     {
       "name": "Móvè",
@@ -61,11 +61,11 @@
   "dayShare": [
     {
       "day": "Tue Dec 15",
-      "pct": 97
+      "pct": 98
     },
     {
       "day": "Mon Dec 14",
-      "pct": 3
+      "pct": 2
     }
   ],
   "bots": [
@@ -74,11 +74,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Tue Dec 15, 2026 · 10:00 AM ET",
-      "lastSort": "2026-12-15T10:00:03-05:00",
+      "lastEt": "Tue Dec 15, 2026 · 10:34 AM ET",
+      "lastSort": "2026-12-15T10:34:28-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 23,
+      "share": 30,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -166,7 +166,7 @@
       "lastSort": "2026-11-14T21:07:58-05:00",
       "work": "Saturday nightly check-in sent; streaks awaiting reply",
       "needs": "Reply to nightly check-in",
-      "share": 12,
+      "share": 11,
       "routines": [
         "Morning life brief",
         "Nightly check-in"
@@ -197,7 +197,7 @@
       "lastSort": "2026-11-18T05:25:00-05:00",
       "work": "Week 1 Day 3 chest + abs card sent",
       "needs": "—",
-      "share": 15,
+      "share": 14,
       "routines": [
         "5:30 AM workout check-in",
         "Post-workout log check"
@@ -213,7 +213,7 @@
       "lastSort": "2026-11-17T07:21:41-05:00",
       "work": "Morning rental check — flagged new and changed listings",
       "needs": "—",
-      "share": 20,
+      "share": 18,
       "routines": [
         "Morning rental listing check"
       ],
@@ -228,7 +228,7 @@
       "lastSort": "2026-11-14T12:12:09-05:00",
       "work": "Flagged a new credit-file alert and asked for a look at the details",
       "needs": "Review the credit-file alert",
-      "share": 7,
+      "share": 6,
       "routines": [
         "Daily finance debrief",
         "Charge watch"
