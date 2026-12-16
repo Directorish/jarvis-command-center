@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-15T20:56:03-05:00",
-  "syncedAtEt": "Tue Dec 15, 2026 · 8:56 PM ET",
+  "syncedAt": "2026-12-15T21:27:48-05:00",
+  "syncedAtEt": "Tue Dec 15, 2026 · 9:27 PM ET",
   "kpis": {
-    "weeklyUsedPct": 3.3,
+    "weeklyUsedPct": 3.5,
     "resetEt": "Mon Dec 21 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -35,27 +35,27 @@
   "usageTop": [
     {
       "name": "J.A.R.V.I.S",
-      "share": 36
+      "share": 34
     },
     {
       "name": "Móvè",
       "share": 16
     },
     {
-      "name": "Rick",
+      "name": "MILO",
       "share": 12
+    },
+    {
+      "name": "Rick",
+      "share": 11
     },
     {
       "name": "JasonX",
       "share": 9
     },
     {
-      "name": "MILO",
-      "share": 7
-    },
-    {
       "name": "ICT TradeBOT",
-      "share": 5
+      "share": 4
     },
     {
       "name": "ERICH",
@@ -65,15 +65,15 @@
   "dayShare": [
     {
       "day": "Tue Dec 15",
-      "pct": 97
+      "pct": 94
     },
     {
       "day": "Wed Dec 16",
-      "pct": 1
+      "pct": 5
     },
     {
       "day": "Mon Dec 14",
-      "pct": 2
+      "pct": 1
     }
   ],
   "bots": [
@@ -82,11 +82,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Tue Dec 15, 2026 · 8:56 PM ET",
-      "lastSort": "2026-12-15T20:56:03-05:00",
+      "lastEt": "Tue Dec 15, 2026 · 9:27 PM ET",
+      "lastSort": "2026-12-15T21:27:48-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 36,
+      "share": 34,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -125,7 +125,7 @@
       "lastSort": "2026-11-15T19:15:15-05:00",
       "work": "Silver-bullet chart markup on a voice call; eval report still blocked on Lucid/TradePath",
       "needs": "Lucid sign-in + TradePath Terms",
-      "share": 5,
+      "share": 4,
       "routines": [
         "ChartingLens lesson + quiz",
         "Study bites",
@@ -174,7 +174,7 @@
       "lastSort": "2026-11-14T21:07:58-05:00",
       "work": "Saturday nightly check-in sent; streaks awaiting reply",
       "needs": "Reply to nightly check-in",
-      "share": 7,
+      "share": 12,
       "routines": [
         "Morning life brief",
         "Nightly check-in"
@@ -221,7 +221,7 @@
       "lastSort": "2026-11-17T07:21:41-05:00",
       "work": "Morning rental check — flagged new and changed listings",
       "needs": "—",
-      "share": 12,
+      "share": 11,
       "routines": [
         "Morning rental listing check"
       ],
