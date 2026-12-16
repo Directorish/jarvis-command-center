@@ -1,6 +1,6 @@
 {
-  "syncedAt": "2026-12-16T02:31:49-05:00",
-  "syncedAtEt": "Wed Dec 16, 2026 · 2:31 AM ET",
+  "syncedAt": "2026-12-16T03:01:14-05:00",
+  "syncedAtEt": "Wed Dec 16, 2026 · 3:01 AM ET",
   "kpis": {
     "weeklyUsedPct": 4,
     "resetEt": "Mon Dec 21 · 6:33 PM ET",
@@ -35,7 +35,7 @@
   "usageTop": [
     {
       "name": "J.A.R.V.I.S",
-      "share": 42
+      "share": 43
     },
     {
       "name": "Móvè",
@@ -51,7 +51,7 @@
     },
     {
       "name": "JasonX",
-      "share": 8
+      "share": 7
     },
     {
       "name": "ICT TradeBOT",
@@ -65,11 +65,11 @@
   "dayShare": [
     {
       "day": "Tue Dec 15",
-      "pct": 82
+      "pct": 81
     },
     {
       "day": "Wed Dec 16",
-      "pct": 17
+      "pct": 18
     },
     {
       "day": "Mon Dec 14",
@@ -82,11 +82,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Wed Dec 16, 2026 · 2:31 AM ET",
-      "lastSort": "2026-12-16T02:31:49-05:00",
+      "lastEt": "Wed Dec 16, 2026 · 3:01 AM ET",
+      "lastSort": "2026-12-16T03:01:14-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 42,
+      "share": 43,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -205,7 +205,7 @@
       "lastSort": "2026-11-18T05:25:00-05:00",
       "work": "Week 1 Day 3 chest + abs card sent",
       "needs": "—",
-      "share": 8,
+      "share": 7,
       "routines": [
         "5:30 AM workout check-in",
         "Post-workout log check"
