@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-16T21:00:29-05:00",
-  "syncedAtEt": "Wed Dec 16, 2026 · 9:00 PM ET",
+  "syncedAt": "2026-12-16T21:32:09-05:00",
+  "syncedAtEt": "Wed Dec 16, 2026 · 9:32 PM ET",
   "kpis": {
-    "weeklyUsedPct": 8.7,
+    "weeklyUsedPct": 8.8,
     "resetEt": "Mon Dec 21 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -39,18 +39,18 @@
     },
     {
       "name": "Rick",
-      "share": 26
+      "share": 25
     },
     {
       "name": "Móvè",
       "share": 16
     },
     {
-      "name": "JasonX",
-      "share": 8
+      "name": "MILO",
+      "share": 9
     },
     {
-      "name": "MILO",
+      "name": "JasonX",
       "share": 7
     },
     {
@@ -65,11 +65,15 @@
   "dayShare": [
     {
       "day": "Tue Dec 15",
-      "pct": 38
+      "pct": 36
     },
     {
       "day": "Wed Dec 16",
       "pct": 61
+    },
+    {
+      "day": "Thu Dec 17",
+      "pct": 2
     },
     {
       "day": "Mon Dec 14",
@@ -82,8 +86,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Wed Dec 16, 2026 · 9:00 PM ET",
-      "lastSort": "2026-12-16T21:00:29-05:00",
+      "lastEt": "Wed Dec 16, 2026 · 9:32 PM ET",
+      "lastSort": "2026-12-16T21:32:09-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 33,
@@ -174,7 +178,7 @@
       "lastSort": "2026-11-14T21:07:58-05:00",
       "work": "Saturday nightly check-in sent; streaks awaiting reply",
       "needs": "Reply to nightly check-in",
-      "share": 7,
+      "share": 9,
       "routines": [
         "Morning life brief",
         "Nightly check-in"
@@ -205,7 +209,7 @@
       "lastSort": "2026-11-18T05:25:00-05:00",
       "work": "Week 1 Day 3 chest + abs card sent",
       "needs": "—",
-      "share": 8,
+      "share": 7,
       "routines": [
         "5:30 AM workout check-in",
         "Post-workout log check"
@@ -221,7 +225,7 @@
       "lastSort": "2026-11-17T07:21:41-05:00",
       "work": "Morning rental check — flagged new and changed listings",
       "needs": "—",
-      "share": 26,
+      "share": 25,
       "routines": [
         "Morning rental listing check"
       ],
