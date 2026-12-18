@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-18T04:57:04-05:00",
-  "syncedAtEt": "Fri Dec 18, 2026 · 4:57 AM ET",
+  "syncedAt": "2026-12-18T05:33:10-05:00",
+  "syncedAtEt": "Fri Dec 18, 2026 · 5:33 AM ET",
   "kpis": {
-    "weeklyUsedPct": 14.5,
+    "weeklyUsedPct": 14.7,
     "resetEt": "Mon Dec 21 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -35,7 +35,7 @@
   "usageTop": [
     {
       "name": "Rick",
-      "share": 31
+      "share": 30
     },
     {
       "name": "J.A.R.V.I.S",
@@ -47,7 +47,7 @@
     },
     {
       "name": "JasonX",
-      "share": 9
+      "share": 11
     },
     {
       "name": "MILO",
@@ -55,7 +55,7 @@
     },
     {
       "name": "ERICH",
-      "share": 4
+      "share": 3
     },
     {
       "name": "Myers",
@@ -73,7 +73,7 @@
     },
     {
       "day": "Wed Dec 16",
-      "pct": 39
+      "pct": 37
     },
     {
       "day": "Thu Dec 17",
@@ -81,7 +81,7 @@
     },
     {
       "day": "Fri Dec 18",
-      "pct": 1
+      "pct": 3
     }
   ],
   "bots": [
@@ -90,8 +90,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Fri Dec 18, 2026 · 4:57 AM ET",
-      "lastSort": "2026-12-18T04:57:04-05:00",
+      "lastEt": "Fri Dec 18, 2026 · 5:33 AM ET",
+      "lastSort": "2026-12-18T05:33:10-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 28,
@@ -213,7 +213,7 @@
       "lastSort": "2026-11-18T05:25:00-05:00",
       "work": "Week 1 Day 3 chest + abs card sent",
       "needs": "—",
-      "share": 9,
+      "share": 11,
       "routines": [
         "5:30 AM workout check-in",
         "Post-workout log check"
@@ -229,7 +229,7 @@
       "lastSort": "2026-11-17T07:21:41-05:00",
       "work": "Morning rental check — flagged new and changed listings",
       "needs": "—",
-      "share": 31,
+      "share": 30,
       "routines": [
         "Morning rental listing check"
       ],
@@ -244,7 +244,7 @@
       "lastSort": "2026-11-14T12:12:09-05:00",
       "work": "Flagged a new credit-file alert and asked for a look at the details",
       "needs": "Review the credit-file alert",
-      "share": 4,
+      "share": 3,
       "routines": [
         "Daily finance debrief",
         "Charge watch"
