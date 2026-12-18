@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-18T11:31:36-05:00",
-  "syncedAtEt": "Fri Dec 18, 2026 · 11:31 AM ET",
+  "syncedAt": "2026-12-18T12:01:35-05:00",
+  "syncedAtEt": "Fri Dec 18, 2026 · 12:01 PM ET",
   "kpis": {
-    "weeklyUsedPct": 17.8,
+    "weeklyUsedPct": 18,
     "resetEt": "Mon Dec 21 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -58,6 +58,10 @@
       "share": 4
     },
     {
+      "name": "M2BOT",
+      "share": 4
+    },
+    {
       "name": "Myers",
       "share": 1
     },
@@ -77,11 +81,11 @@
     },
     {
       "day": "Thu Dec 17",
-      "pct": 33
+      "pct": 32
     },
     {
       "day": "Fri Dec 18",
-      "pct": 19
+      "pct": 20
     }
   ],
   "bots": [
@@ -90,8 +94,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Fri Dec 18, 2026 · 11:31 AM ET",
-      "lastSort": "2026-12-18T11:31:36-05:00",
+      "lastEt": "Fri Dec 18, 2026 · 12:01 PM ET",
+      "lastSort": "2026-12-18T12:01:35-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 27,
