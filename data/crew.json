@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-18T05:33:10-05:00",
-  "syncedAtEt": "Fri Dec 18, 2026 · 5:33 AM ET",
+  "syncedAt": "2026-12-18T06:03:47-05:00",
+  "syncedAtEt": "Fri Dec 18, 2026 · 6:03 AM ET",
   "kpis": {
-    "weeklyUsedPct": 14.7,
+    "weeklyUsedPct": 14.9,
     "resetEt": "Mon Dec 21 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -51,11 +51,11 @@
     },
     {
       "name": "MILO",
-      "share": 9
+      "share": 8
     },
     {
       "name": "ERICH",
-      "share": 3
+      "share": 4
     },
     {
       "name": "Myers",
@@ -69,11 +69,11 @@
   "dayShare": [
     {
       "day": "Tue Dec 15",
-      "pct": 23
+      "pct": 21
     },
     {
       "day": "Wed Dec 16",
-      "pct": 37
+      "pct": 38
     },
     {
       "day": "Thu Dec 17",
@@ -81,7 +81,7 @@
     },
     {
       "day": "Fri Dec 18",
-      "pct": 3
+      "pct": 4
     }
   ],
   "bots": [
@@ -90,8 +90,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Fri Dec 18, 2026 · 5:33 AM ET",
-      "lastSort": "2026-12-18T05:33:10-05:00",
+      "lastEt": "Fri Dec 18, 2026 · 6:03 AM ET",
+      "lastSort": "2026-12-18T06:03:47-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 28,
@@ -182,7 +182,7 @@
       "lastSort": "2026-11-14T21:07:58-05:00",
       "work": "Saturday nightly check-in sent; streaks awaiting reply",
       "needs": "Reply to nightly check-in",
-      "share": 9,
+      "share": 8,
       "routines": [
         "Morning life brief",
         "Nightly check-in"
@@ -244,7 +244,7 @@
       "lastSort": "2026-11-14T12:12:09-05:00",
       "work": "Flagged a new credit-file alert and asked for a look at the details",
       "needs": "Review the credit-file alert",
-      "share": 3,
+      "share": 4,
       "routines": [
         "Daily finance debrief",
         "Charge watch"
