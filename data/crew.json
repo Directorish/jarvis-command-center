@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-19T10:01:51-05:00",
-  "syncedAtEt": "Sat Dec 19, 2026 · 10:01 AM ET",
+  "syncedAt": "2026-12-19T10:31:04-05:00",
+  "syncedAtEt": "Sat Dec 19, 2026 · 10:31 AM ET",
   "kpis": {
-    "weeklyUsedPct": 21.5,
+    "weeklyUsedPct": 21.7,
     "resetEt": "Mon Dec 21 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -39,7 +39,7 @@
     },
     {
       "name": "J.A.R.V.I.S",
-      "share": 27
+      "share": 28
     },
     {
       "name": "Móvè",
@@ -55,7 +55,7 @@
     },
     {
       "name": "ERICH",
-      "share": 4
+      "share": 3
     },
     {
       "name": "Myers",
@@ -69,7 +69,7 @@
   "dayShare": [
     {
       "day": "Tue Dec 15",
-      "pct": 16
+      "pct": 15
     },
     {
       "day": "Wed Dec 16",
@@ -85,7 +85,7 @@
     },
     {
       "day": "Sat Dec 19",
-      "pct": 12
+      "pct": 13
     }
   ],
   "bots": [
@@ -94,11 +94,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Sat Dec 19, 2026 · 10:01 AM ET",
-      "lastSort": "2026-12-19T10:01:51-05:00",
+      "lastEt": "Sat Dec 19, 2026 · 10:31 AM ET",
+      "lastSort": "2026-12-19T10:31:04-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 27,
+      "share": 28,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -248,7 +248,7 @@
       "lastSort": "2026-11-14T12:12:09-05:00",
       "work": "Flagged a new credit-file alert and asked for a look at the details",
       "needs": "Review the credit-file alert",
-      "share": 4,
+      "share": 3,
       "routines": [
         "Daily finance debrief",
         "Charge watch"
