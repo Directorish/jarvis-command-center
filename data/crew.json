@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-20T05:32:36-05:00",
-  "syncedAtEt": "Sun Dec 20, 2026 · 5:32 AM ET",
+  "syncedAt": "2026-12-20T06:01:48-05:00",
+  "syncedAtEt": "Sun Dec 20, 2026 · 6:01 AM ET",
   "kpis": {
-    "weeklyUsedPct": 22.4,
+    "weeklyUsedPct": 22.5,
     "resetEt": "Mon Dec 21 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -73,7 +73,7 @@
     },
     {
       "day": "Wed Dec 16",
-      "pct": 25
+      "pct": 24
     },
     {
       "day": "Thu Dec 17",
@@ -89,7 +89,7 @@
     },
     {
       "day": "Sun Dec 20",
-      "pct": 1
+      "pct": 2
     }
   ],
   "bots": [
@@ -98,8 +98,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Sun Dec 20, 2026 · 5:32 AM ET",
-      "lastSort": "2026-12-20T05:32:36-05:00",
+      "lastEt": "Sun Dec 20, 2026 · 6:01 AM ET",
+      "lastSort": "2026-12-20T06:01:48-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 29,
