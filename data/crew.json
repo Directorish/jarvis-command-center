@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-20T15:29:24-05:00",
-  "syncedAtEt": "Sun Dec 20, 2026 · 3:29 PM ET",
+  "syncedAt": "2026-12-20T15:58:08-05:00",
+  "syncedAtEt": "Sun Dec 20, 2026 · 3:58 PM ET",
   "kpis": {
-    "weeklyUsedPct": 31.4,
+    "weeklyUsedPct": 31.9,
     "resetEt": "Mon Dec 21 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -35,7 +35,7 @@
   "usageTop": [
     {
       "name": "Rick",
-      "share": 26
+      "share": 25
     },
     {
       "name": "J.A.R.V.I.S",
@@ -43,7 +43,7 @@
     },
     {
       "name": "Salem",
-      "share": 9
+      "share": 10
     },
     {
       "name": "Móvè",
@@ -85,7 +85,7 @@
     },
     {
       "day": "Fri Dec 18",
-      "pct": 15
+      "pct": 14
     },
     {
       "day": "Sat Dec 19",
@@ -93,7 +93,7 @@
     },
     {
       "day": "Sun Dec 20",
-      "pct": 20
+      "pct": 21
     }
   ],
   "bots": [
@@ -102,8 +102,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Sun Dec 20, 2026 · 3:29 PM ET",
-      "lastSort": "2026-12-20T15:29:24-05:00",
+      "lastEt": "Sun Dec 20, 2026 · 3:58 PM ET",
+      "lastSort": "2026-12-20T15:58:08-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 24,
@@ -210,7 +210,7 @@
       "lastSort": 1020,
       "work": "No readable chat since Oct 20; morning warehouse listings still consuming usage",
       "needs": "—",
-      "share": 9,
+      "share": 10,
       "routines": [
         "Morning warehouse listings (~55/wk)"
       ],
@@ -241,7 +241,7 @@
       "lastSort": "2026-11-17T07:21:41-05:00",
       "work": "Morning rental check — flagged new and changed listings",
       "needs": "—",
-      "share": 26,
+      "share": 25,
       "routines": [
         "Morning rental listing check"
       ],
