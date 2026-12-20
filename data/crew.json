@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-20T11:29:23-05:00",
-  "syncedAtEt": "Sun Dec 20, 2026 · 11:29 AM ET",
+  "syncedAt": "2026-12-20T11:57:25-05:00",
+  "syncedAtEt": "Sun Dec 20, 2026 · 11:57 AM ET",
   "kpis": {
-    "weeklyUsedPct": 25.2,
+    "weeklyUsedPct": 25.3,
     "resetEt": "Mon Dec 21 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -58,11 +58,11 @@
       "share": 3
     },
     {
-      "name": "Myers",
+      "name": "Salem",
       "share": 1
     },
     {
-      "name": "Salem",
+      "name": "Myers",
       "share": 1
     },
     {
@@ -102,8 +102,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Sun Dec 20, 2026 · 11:29 AM ET",
-      "lastSort": "2026-12-20T11:29:23-05:00",
+      "lastEt": "Sun Dec 20, 2026 · 11:57 AM ET",
+      "lastSort": "2026-12-20T11:57:25-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 29,
