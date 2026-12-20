@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-20T10:27:52-05:00",
-  "syncedAtEt": "Sun Dec 20, 2026 · 10:27 AM ET",
+  "syncedAt": "2026-12-20T11:04:10-05:00",
+  "syncedAtEt": "Sun Dec 20, 2026 · 11:04 AM ET",
   "kpis": {
-    "weeklyUsedPct": 24.4,
+    "weeklyUsedPct": 25.2,
     "resetEt": "Mon Dec 21 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -35,15 +35,15 @@
   "usageTop": [
     {
       "name": "Rick",
-      "share": 33
+      "share": 32
     },
     {
       "name": "J.A.R.V.I.S",
-      "share": 30
+      "share": 29
     },
     {
       "name": "Móvè",
-      "share": 11
+      "share": 10
     },
     {
       "name": "MILO",
@@ -51,7 +51,7 @@
     },
     {
       "name": "JasonX",
-      "share": 9
+      "share": 8
     },
     {
       "name": "ERICH",
@@ -62,6 +62,10 @@
       "share": 1
     },
     {
+      "name": "Salem",
+      "share": 1
+    },
+    {
       "name": "ICT TradeBOT",
       "share": 1
     }
@@ -69,15 +73,15 @@
   "dayShare": [
     {
       "day": "Tue Dec 15",
-      "pct": 13
+      "pct": 12
     },
     {
       "day": "Wed Dec 16",
-      "pct": 22
+      "pct": 21
     },
     {
       "day": "Thu Dec 17",
-      "pct": 24
+      "pct": 23
     },
     {
       "day": "Fri Dec 18",
@@ -85,11 +89,11 @@
     },
     {
       "day": "Sat Dec 19",
-      "pct": 13
+      "pct": 12
     },
     {
       "day": "Sun Dec 20",
-      "pct": 9
+      "pct": 13
     }
   ],
   "bots": [
@@ -98,11 +102,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Sun Dec 20, 2026 · 10:27 AM ET",
-      "lastSort": "2026-12-20T10:27:52-05:00",
+      "lastEt": "Sun Dec 20, 2026 · 11:04 AM ET",
+      "lastSort": "2026-12-20T11:04:10-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 30,
+      "share": 29,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -175,7 +179,7 @@
       "lastSort": 1814,
       "work": "Work email debrief; new website quotes; booking follow-ups",
       "needs": "Draft approvals for pending client replies",
-      "share": 11,
+      "share": 10,
       "routines": [
         "Client/business/capital email debrief (~25/wk)"
       ],
@@ -206,7 +210,7 @@
       "lastSort": 1020,
       "work": "No readable chat since Oct 20; morning warehouse listings still consuming usage",
       "needs": "—",
-      "share": 0,
+      "share": 1,
       "routines": [
         "Morning warehouse listings (~55/wk)"
       ],
@@ -221,7 +225,7 @@
       "lastSort": "2026-11-18T05:25:00-05:00",
       "work": "Week 1 Day 3 chest + abs card sent",
       "needs": "—",
-      "share": 9,
+      "share": 8,
       "routines": [
         "5:30 AM workout check-in",
         "Post-workout log check"
@@ -237,7 +241,7 @@
       "lastSort": "2026-11-17T07:21:41-05:00",
       "work": "Morning rental check — flagged new and changed listings",
       "needs": "—",
-      "share": 33,
+      "share": 32,
       "routines": [
         "Morning rental listing check"
       ],
