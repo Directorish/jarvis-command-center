@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-21T11:32:49-05:00",
-  "syncedAtEt": "Mon Dec 21, 2026 · 11:32 AM ET",
+  "syncedAt": "2026-12-21T11:56:08-05:00",
+  "syncedAtEt": "Mon Dec 21, 2026 · 11:56 AM ET",
   "kpis": {
-    "weeklyUsedPct": 43.9,
+    "weeklyUsedPct": 44.3,
     "resetEt": "Mon Dec 21 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -35,7 +35,7 @@
   "usageTop": [
     {
       "name": "Salem",
-      "share": 26
+      "share": 25
     },
     {
       "name": "Rick",
@@ -47,7 +47,7 @@
     },
     {
       "name": "Móvè",
-      "share": 7
+      "share": 8
     },
     {
       "name": "MILO",
@@ -69,11 +69,11 @@
   "dayShare": [
     {
       "day": "Sun Dec 20",
-      "pct": 24
+      "pct": 23
     },
     {
       "day": "Mon Dec 21",
-      "pct": 18
+      "pct": 19
     },
     {
       "day": "Tue Dec 15",
@@ -102,8 +102,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Mon Dec 21, 2026 · 11:32 AM ET",
-      "lastSort": "2026-12-21T11:32:49-05:00",
+      "lastEt": "Mon Dec 21, 2026 · 11:56 AM ET",
+      "lastSort": "2026-12-21T11:56:08-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 20,
@@ -179,7 +179,7 @@
       "lastSort": 1814,
       "work": "Work email debrief; new website quotes; booking follow-ups",
       "needs": "Draft approvals for pending client replies",
-      "share": 7,
+      "share": 8,
       "routines": [
         "Client/business/capital email debrief (~25/wk)"
       ],
@@ -210,7 +210,7 @@
       "lastSort": 1020,
       "work": "No readable chat since Oct 20; morning warehouse listings still consuming usage",
       "needs": "—",
-      "share": 26,
+      "share": 25,
       "routines": [
         "Morning warehouse listings (~55/wk)"
       ],
