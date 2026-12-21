@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-20T23:00:49-05:00",
-  "syncedAtEt": "Sun Dec 20, 2026 · 11:00 PM ET",
+  "syncedAt": "2026-12-20T23:28:14-05:00",
+  "syncedAtEt": "Sun Dec 20, 2026 · 11:28 PM ET",
   "kpis": {
-    "weeklyUsedPct": 36.8,
+    "weeklyUsedPct": 37.4,
     "resetEt": "Mon Dec 21 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -34,15 +34,15 @@
   ],
   "usageTop": [
     {
+      "name": "Salem",
+      "share": 22
+    },
+    {
       "name": "Rick",
       "share": 22
     },
     {
       "name": "J.A.R.V.I.S",
-      "share": 21
-    },
-    {
-      "name": "Salem",
       "share": 21
     },
     {
@@ -64,13 +64,17 @@
     {
       "name": "ICT TradeBOT",
       "share": 1
-    },
-    {
-      "name": "Myers",
-      "share": 1
     }
   ],
   "dayShare": [
+    {
+      "day": "Sun Dec 20",
+      "pct": 27
+    },
+    {
+      "day": "Mon Dec 21",
+      "pct": 4
+    },
     {
       "day": "Tue Dec 15",
       "pct": 9
@@ -81,7 +85,7 @@
     },
     {
       "day": "Thu Dec 17",
-      "pct": 15
+      "pct": 14
     },
     {
       "day": "Fri Dec 18",
@@ -90,14 +94,6 @@
     {
       "day": "Sat Dec 19",
       "pct": 9
-    },
-    {
-      "day": "Sun Dec 20",
-      "pct": 28
-    },
-    {
-      "day": "Mon Dec 21",
-      "pct": 2
     }
   ],
   "bots": [
@@ -106,8 +102,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Sun Dec 20, 2026 · 11:00 PM ET",
-      "lastSort": "2026-12-20T23:00:49-05:00",
+      "lastEt": "Sun Dec 20, 2026 · 11:28 PM ET",
+      "lastSort": "2026-12-20T23:28:14-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 21,
@@ -214,7 +210,7 @@
       "lastSort": 1020,
       "work": "No readable chat since Oct 20; morning warehouse listings still consuming usage",
       "needs": "—",
-      "share": 21,
+      "share": 22,
       "routines": [
         "Morning warehouse listings (~55/wk)"
       ],
@@ -276,7 +272,7 @@
       "lastSort": 937,
       "work": "Last readable: movie recommendation card",
       "needs": "—",
-      "share": 1,
+      "share": 0,
       "routines": [],
       "group": "other"
     },
