@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-20T21:03:50-05:00",
-  "syncedAtEt": "Sun Dec 20, 2026 · 9:03 PM ET",
+  "syncedAt": "2026-12-20T21:29:36-05:00",
+  "syncedAtEt": "Sun Dec 20, 2026 · 9:29 PM ET",
   "kpis": {
-    "weeklyUsedPct": 35.9,
+    "weeklyUsedPct": 36.1,
     "resetEt": "Mon Dec 21 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -46,11 +46,11 @@
       "share": 19
     },
     {
-      "name": "Móvè",
+      "name": "MILO",
       "share": 7
     },
     {
-      "name": "MILO",
+      "name": "Móvè",
       "share": 7
     },
     {
@@ -102,8 +102,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Sun Dec 20, 2026 · 9:03 PM ET",
-      "lastSort": "2026-12-20T21:03:50-05:00",
+      "lastEt": "Sun Dec 20, 2026 · 9:29 PM ET",
+      "lastSort": "2026-12-20T21:29:36-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 22,
