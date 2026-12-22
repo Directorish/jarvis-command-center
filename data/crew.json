@@ -1,6 +1,6 @@
 {
-  "syncedAt": "2026-12-22T11:05:10-05:00",
-  "syncedAtEt": "Tue Dec 22, 2026 · 11:05 AM ET",
+  "syncedAt": "2026-12-22T11:28:21-05:00",
+  "syncedAtEt": "Tue Dec 22, 2026 · 11:28 AM ET",
   "kpis": {
     "weeklyUsedPct": 3.3,
     "resetEt": "Mon Dec 28 · 6:33 PM ET",
@@ -35,7 +35,7 @@
   "usageTop": [
     {
       "name": "J.A.R.V.I.S",
-      "share": 37
+      "share": 38
     },
     {
       "name": "Rick",
@@ -55,7 +55,7 @@
     },
     {
       "name": "ERICH",
-      "share": 6
+      "share": 5
     },
     {
       "name": "Salem",
@@ -74,11 +74,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Tue Dec 22, 2026 · 11:05 AM ET",
-      "lastSort": "2026-12-22T11:05:10-05:00",
+      "lastEt": "Tue Dec 22, 2026 · 11:28 AM ET",
+      "lastSort": "2026-12-22T11:28:21-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 37,
+      "share": 38,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -228,7 +228,7 @@
       "lastSort": "2026-11-14T12:12:09-05:00",
       "work": "Flagged a new credit-file alert and asked for a look at the details",
       "needs": "Review the credit-file alert",
-      "share": 6,
+      "share": 5,
       "routines": [
         "Daily finance debrief",
         "Charge watch"
