@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-22T17:29:57-05:00",
-  "syncedAtEt": "Tue Dec 22, 2026 · 5:29 PM ET",
+  "syncedAt": "2026-12-22T17:57:07-05:00",
+  "syncedAtEt": "Tue Dec 22, 2026 · 5:57 PM ET",
   "kpis": {
-    "weeklyUsedPct": 5.1,
+    "weeklyUsedPct": 5.3,
     "resetEt": "Mon Dec 28 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -35,11 +35,11 @@
   "usageTop": [
     {
       "name": "J.A.R.V.I.S",
-      "share": 43
+      "share": 42
     },
     {
       "name": "Móvè",
-      "share": 17
+      "share": 21
     },
     {
       "name": "Rick",
@@ -51,7 +51,7 @@
     },
     {
       "name": "Salem",
-      "share": 7
+      "share": 6
     },
     {
       "name": "JasonX",
@@ -59,7 +59,7 @@
     },
     {
       "name": "ERICH",
-      "share": 5
+      "share": 4
     }
   ],
   "dayShare": [
@@ -74,11 +74,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Tue Dec 22, 2026 · 5:29 PM ET",
-      "lastSort": "2026-12-22T17:29:57-05:00",
+      "lastEt": "Tue Dec 22, 2026 · 5:57 PM ET",
+      "lastSort": "2026-12-22T17:57:07-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 43,
+      "share": 42,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -151,7 +151,7 @@
       "lastSort": 1814,
       "work": "Work email debrief; new website quotes; booking follow-ups",
       "needs": "Draft approvals for pending client replies",
-      "share": 17,
+      "share": 21,
       "routines": [
         "Client/business/capital email debrief (~25/wk)"
       ],
@@ -182,7 +182,7 @@
       "lastSort": 1020,
       "work": "No readable chat since Oct 20; morning warehouse listings still consuming usage",
       "needs": "—",
-      "share": 7,
+      "share": 6,
       "routines": [
         "Morning warehouse listings (~55/wk)"
       ],
@@ -228,7 +228,7 @@
       "lastSort": "2026-11-14T12:12:09-05:00",
       "work": "Flagged a new credit-file alert and asked for a look at the details",
       "needs": "Review the credit-file alert",
-      "share": 5,
+      "share": 4,
       "routines": [
         "Daily finance debrief",
         "Charge watch"
