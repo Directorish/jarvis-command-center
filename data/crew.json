@@ -1,6 +1,6 @@
 {
-  "syncedAt": "2026-12-22T02:56:42-05:00",
-  "syncedAtEt": "Tue Dec 22, 2026 · 2:56 AM ET",
+  "syncedAt": "2026-12-22T03:32:17-05:00",
+  "syncedAtEt": "Tue Dec 22, 2026 · 3:32 AM ET",
   "kpis": {
     "weeklyUsedPct": 0.4,
     "resetEt": "Mon Dec 28 · 6:33 PM ET",
@@ -35,11 +35,15 @@
   "usageTop": [
     {
       "name": "J.A.R.V.I.S",
-      "share": 60
+      "share": 54
     },
     {
       "name": "MILO",
-      "share": 40
+      "share": 35
+    },
+    {
+      "name": "Salem",
+      "share": 11
     }
   ],
   "dayShare": [
@@ -58,11 +62,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Tue Dec 22, 2026 · 2:56 AM ET",
-      "lastSort": "2026-12-22T02:56:42-05:00",
+      "lastEt": "Tue Dec 22, 2026 · 3:32 AM ET",
+      "lastSort": "2026-12-22T03:32:17-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 60,
+      "share": 54,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -150,7 +154,7 @@
       "lastSort": "2026-11-14T21:07:58-05:00",
       "work": "Saturday nightly check-in sent; streaks awaiting reply",
       "needs": "Reply to nightly check-in",
-      "share": 40,
+      "share": 35,
       "routines": [
         "Morning life brief",
         "Nightly check-in"
@@ -166,7 +170,7 @@
       "lastSort": 1020,
       "work": "No readable chat since Oct 20; morning warehouse listings still consuming usage",
       "needs": "—",
-      "share": 0,
+      "share": 11,
       "routines": [
         "Morning warehouse listings (~55/wk)"
       ],
