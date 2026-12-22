@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-22T15:59:31-05:00",
-  "syncedAtEt": "Tue Dec 22, 2026 · 3:59 PM ET",
+  "syncedAt": "2026-12-22T16:34:55-05:00",
+  "syncedAtEt": "Tue Dec 22, 2026 · 4:34 PM ET",
   "kpis": {
-    "weeklyUsedPct": 4.7,
+    "weeklyUsedPct": 4.8,
     "resetEt": "Mon Dec 28 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -35,11 +35,11 @@
   "usageTop": [
     {
       "name": "J.A.R.V.I.S",
-      "share": 39
+      "share": 40
     },
     {
       "name": "Móvè",
-      "share": 19
+      "share": 18
     },
     {
       "name": "Rick",
@@ -74,11 +74,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Tue Dec 22, 2026 · 3:59 PM ET",
-      "lastSort": "2026-12-22T15:59:31-05:00",
+      "lastEt": "Tue Dec 22, 2026 · 4:34 PM ET",
+      "lastSort": "2026-12-22T16:34:55-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 39,
+      "share": 40,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -151,7 +151,7 @@
       "lastSort": 1814,
       "work": "Work email debrief; new website quotes; booking follow-ups",
       "needs": "Draft approvals for pending client replies",
-      "share": 19,
+      "share": 18,
       "routines": [
         "Client/business/capital email debrief (~25/wk)"
       ],
