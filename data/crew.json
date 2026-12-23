@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-23T07:29:21-05:00",
-  "syncedAtEt": "Wed Dec 23, 2026 · 7:29 AM ET",
+  "syncedAt": "2026-12-23T07:57:18-05:00",
+  "syncedAtEt": "Wed Dec 23, 2026 · 7:57 AM ET",
   "kpis": {
-    "weeklyUsedPct": 8.3,
+    "weeklyUsedPct": 8.6,
     "resetEt": "Mon Dec 28 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -35,7 +35,7 @@
   "usageTop": [
     {
       "name": "J.A.R.V.I.S",
-      "share": 29
+      "share": 28
     },
     {
       "name": "Móvè",
@@ -43,19 +43,19 @@
     },
     {
       "name": "Rick",
-      "share": 11
+      "share": 10
     },
     {
       "name": "MILO",
-      "share": 6
+      "share": 9
     },
     {
       "name": "JasonX",
-      "share": 4
+      "share": 5
     },
     {
       "name": "Salem",
-      "share": 4
+      "share": 5
     },
     {
       "name": "ERICH",
@@ -65,11 +65,11 @@
   "dayShare": [
     {
       "day": "Tue Dec 22",
-      "pct": 48
+      "pct": 47
     },
     {
       "day": "Wed Dec 23",
-      "pct": 52
+      "pct": 53
     }
   ],
   "bots": [
@@ -78,11 +78,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Wed Dec 23, 2026 · 7:29 AM ET",
-      "lastSort": "2026-12-23T07:29:21-05:00",
+      "lastEt": "Wed Dec 23, 2026 · 7:57 AM ET",
+      "lastSort": "2026-12-23T07:57:18-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 29,
+      "share": 28,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -170,7 +170,7 @@
       "lastSort": "2026-11-14T21:07:58-05:00",
       "work": "Saturday nightly check-in sent; streaks awaiting reply",
       "needs": "Reply to nightly check-in",
-      "share": 6,
+      "share": 9,
       "routines": [
         "Morning life brief",
         "Nightly check-in"
@@ -186,7 +186,7 @@
       "lastSort": 1020,
       "work": "No readable chat since Oct 20; morning warehouse listings still consuming usage",
       "needs": "—",
-      "share": 4,
+      "share": 5,
       "routines": [
         "Morning warehouse listings (~55/wk)"
       ],
@@ -201,7 +201,7 @@
       "lastSort": "2026-11-18T05:25:00-05:00",
       "work": "Week 1 Day 3 chest + abs card sent",
       "needs": "—",
-      "share": 4,
+      "share": 5,
       "routines": [
         "5:30 AM workout check-in",
         "Post-workout log check"
@@ -217,7 +217,7 @@
       "lastSort": "2026-11-17T07:21:41-05:00",
       "work": "Morning rental check — flagged new and changed listings",
       "needs": "—",
-      "share": 11,
+      "share": 10,
       "routines": [
         "Morning rental listing check"
       ],
