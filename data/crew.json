@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-22T21:26:57-05:00",
-  "syncedAtEt": "Tue Dec 22, 2026 · 9:26 PM ET",
+  "syncedAt": "2026-12-22T21:57:28-05:00",
+  "syncedAtEt": "Tue Dec 22, 2026 · 9:57 PM ET",
   "kpis": {
-    "weeklyUsedPct": 5.8,
+    "weeklyUsedPct": 6,
     "resetEt": "Mon Dec 28 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -35,7 +35,7 @@
   "usageTop": [
     {
       "name": "J.A.R.V.I.S",
-      "share": 37
+      "share": 36
     },
     {
       "name": "Móvè",
@@ -43,11 +43,11 @@
     },
     {
       "name": "MILO",
-      "share": 11
+      "share": 10
     },
     {
       "name": "Rick",
-      "share": 10
+      "share": 9
     },
     {
       "name": "Salem",
@@ -65,11 +65,11 @@
   "dayShare": [
     {
       "day": "Tue Dec 22",
-      "pct": 85
+      "pct": 83
     },
     {
       "day": "Wed Dec 23",
-      "pct": 15
+      "pct": 17
     }
   ],
   "bots": [
@@ -78,11 +78,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Tue Dec 22, 2026 · 9:26 PM ET",
-      "lastSort": "2026-12-22T21:26:57-05:00",
+      "lastEt": "Tue Dec 22, 2026 · 9:57 PM ET",
+      "lastSort": "2026-12-22T21:57:28-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 37,
+      "share": 36,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -170,7 +170,7 @@
       "lastSort": "2026-11-14T21:07:58-05:00",
       "work": "Saturday nightly check-in sent; streaks awaiting reply",
       "needs": "Reply to nightly check-in",
-      "share": 11,
+      "share": 10,
       "routines": [
         "Morning life brief",
         "Nightly check-in"
@@ -217,7 +217,7 @@
       "lastSort": "2026-11-17T07:21:41-05:00",
       "work": "Morning rental check — flagged new and changed listings",
       "needs": "—",
-      "share": 10,
+      "share": 9,
       "routines": [
         "Morning rental listing check"
       ],
