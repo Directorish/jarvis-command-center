@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-24T16:28:09-05:00",
-  "syncedAtEt": "Thu Dec 24, 2026 · 4:28 PM ET",
+  "syncedAt": "2026-12-24T16:55:54-05:00",
+  "syncedAtEt": "Thu Dec 24, 2026 · 4:55 PM ET",
   "kpis": {
-    "weeklyUsedPct": 16.1,
+    "weeklyUsedPct": 16.3,
     "resetEt": "Mon Dec 28 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -60,6 +60,10 @@
     {
       "name": "ERICH",
       "share": 2
+    },
+    {
+      "name": "Myers",
+      "share": 1
     }
   ],
   "dayShare": [
@@ -69,11 +73,11 @@
     },
     {
       "day": "Wed Dec 23",
-      "pct": 37
+      "pct": 36
     },
     {
       "day": "Thu Dec 24",
-      "pct": 33
+      "pct": 34
     }
   ],
   "bots": [
@@ -82,8 +86,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Thu Dec 24, 2026 · 4:28 PM ET",
-      "lastSort": "2026-12-24T16:28:09-05:00",
+      "lastEt": "Thu Dec 24, 2026 · 4:55 PM ET",
+      "lastSort": "2026-12-24T16:55:54-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 25,
@@ -252,7 +256,7 @@
       "lastSort": 937,
       "work": "Last readable: movie recommendation card",
       "needs": "—",
-      "share": 0,
+      "share": 1,
       "routines": [],
       "group": "other"
     },
