@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-24T07:57:32-05:00",
-  "syncedAtEt": "Thu Dec 24, 2026 · 7:57 AM ET",
+  "syncedAt": "2026-12-24T08:26:19-05:00",
+  "syncedAtEt": "Thu Dec 24, 2026 · 8:26 AM ET",
   "kpis": {
-    "weeklyUsedPct": 12,
+    "weeklyUsedPct": 12.3,
     "resetEt": "Mon Dec 28 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -35,11 +35,11 @@
   "usageTop": [
     {
       "name": "J.A.R.V.I.S",
-      "share": 30
+      "share": 32
     },
     {
       "name": "Salem",
-      "share": 13
+      "share": 12
     },
     {
       "name": "Rick",
@@ -51,7 +51,7 @@
     },
     {
       "name": "MILO",
-      "share": 9
+      "share": 8
     },
     {
       "name": "JasonX",
@@ -59,21 +59,21 @@
     },
     {
       "name": "ERICH",
-      "share": 2
+      "share": 3
     }
   ],
   "dayShare": [
     {
       "day": "Tue Dec 22",
-      "pct": 30
+      "pct": 29
     },
     {
       "day": "Wed Dec 23",
-      "pct": 55
+      "pct": 52
     },
     {
       "day": "Thu Dec 24",
-      "pct": 13
+      "pct": 17
     }
   ],
   "bots": [
@@ -82,11 +82,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Thu Dec 24, 2026 · 7:57 AM ET",
-      "lastSort": "2026-12-24T07:57:32-05:00",
+      "lastEt": "Thu Dec 24, 2026 · 8:26 AM ET",
+      "lastSort": "2026-12-24T08:26:19-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 30,
+      "share": 32,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -174,7 +174,7 @@
       "lastSort": "2026-11-14T21:07:58-05:00",
       "work": "Saturday nightly check-in sent; streaks awaiting reply",
       "needs": "Reply to nightly check-in",
-      "share": 9,
+      "share": 8,
       "routines": [
         "Morning life brief",
         "Nightly check-in"
@@ -190,7 +190,7 @@
       "lastSort": 1020,
       "work": "No readable chat since Oct 20; morning warehouse listings still consuming usage",
       "needs": "—",
-      "share": 13,
+      "share": 12,
       "routines": [
         "Morning warehouse listings (~55/wk)"
       ],
@@ -236,7 +236,7 @@
       "lastSort": "2026-11-14T12:12:09-05:00",
       "work": "Flagged a new credit-file alert and asked for a look at the details",
       "needs": "Review the credit-file alert",
-      "share": 2,
+      "share": 3,
       "routines": [
         "Daily finance debrief",
         "Charge watch"
