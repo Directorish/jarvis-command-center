@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-24T05:30:25-05:00",
-  "syncedAtEt": "Thu Dec 24, 2026 · 5:30 AM ET",
+  "syncedAt": "2026-12-24T06:03:28-05:00",
+  "syncedAtEt": "Thu Dec 24, 2026 · 6:03 AM ET",
   "kpis": {
-    "weeklyUsedPct": 11.1,
+    "weeklyUsedPct": 11.3,
     "resetEt": "Mon Dec 28 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -55,7 +55,7 @@
     },
     {
       "name": "JasonX",
-      "share": 3
+      "share": 4
     },
     {
       "name": "ERICH",
@@ -65,15 +65,15 @@
   "dayShare": [
     {
       "day": "Tue Dec 22",
-      "pct": 33
+      "pct": 32
     },
     {
       "day": "Wed Dec 23",
-      "pct": 60
+      "pct": 59
     },
     {
       "day": "Thu Dec 24",
-      "pct": 5
+      "pct": 7
     }
   ],
   "bots": [
@@ -82,8 +82,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Thu Dec 24, 2026 · 5:30 AM ET",
-      "lastSort": "2026-12-24T05:30:25-05:00",
+      "lastEt": "Thu Dec 24, 2026 · 6:03 AM ET",
+      "lastSort": "2026-12-24T06:03:28-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 33,
@@ -205,7 +205,7 @@
       "lastSort": "2026-11-18T05:25:00-05:00",
       "work": "Week 1 Day 3 chest + abs card sent",
       "needs": "—",
-      "share": 3,
+      "share": 4,
       "routines": [
         "5:30 AM workout check-in",
         "Post-workout log check"
