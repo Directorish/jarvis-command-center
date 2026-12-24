@@ -1,6 +1,6 @@
 {
-  "syncedAt": "2026-12-24T16:55:54-05:00",
-  "syncedAtEt": "Thu Dec 24, 2026 · 4:55 PM ET",
+  "syncedAt": "2026-12-24T17:29:29-05:00",
+  "syncedAtEt": "Thu Dec 24, 2026 · 5:29 PM ET",
   "kpis": {
     "weeklyUsedPct": 16.3,
     "resetEt": "Mon Dec 28 · 6:33 PM ET",
@@ -35,7 +35,7 @@
   "usageTop": [
     {
       "name": "J.A.R.V.I.S",
-      "share": 25
+      "share": 24
     },
     {
       "name": "Salem",
@@ -63,7 +63,7 @@
     },
     {
       "name": "Myers",
-      "share": 1
+      "share": 2
     }
   ],
   "dayShare": [
@@ -86,11 +86,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Thu Dec 24, 2026 · 4:55 PM ET",
-      "lastSort": "2026-12-24T16:55:54-05:00",
+      "lastEt": "Thu Dec 24, 2026 · 5:29 PM ET",
+      "lastSort": "2026-12-24T17:29:29-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 25,
+      "share": 24,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -256,7 +256,7 @@
       "lastSort": 937,
       "work": "Last readable: movie recommendation card",
       "needs": "—",
-      "share": 1,
+      "share": 2,
       "routines": [],
       "group": "other"
     },
