@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-25T05:25:18-05:00",
-  "syncedAtEt": "Fri Dec 25, 2026 · 5:25 AM ET",
+  "syncedAt": "2026-12-25T06:02:38-05:00",
+  "syncedAtEt": "Fri Dec 25, 2026 · 6:02 AM ET",
   "kpis": {
-    "weeklyUsedPct": 16.6,
+    "weeklyUsedPct": 16.8,
     "resetEt": "Mon Dec 28 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -47,7 +47,7 @@
     },
     {
       "name": "Rick",
-      "share": 8
+      "share": 7
     },
     {
       "name": "MILO",
@@ -55,7 +55,7 @@
     },
     {
       "name": "JasonX",
-      "share": 3
+      "share": 4
     },
     {
       "name": "ERICH",
@@ -69,7 +69,7 @@
   "dayShare": [
     {
       "day": "Tue Dec 22",
-      "pct": 21
+      "pct": 20
     },
     {
       "day": "Wed Dec 23",
@@ -81,7 +81,7 @@
     },
     {
       "day": "Fri Dec 25",
-      "pct": 1
+      "pct": 2
     }
   ],
   "bots": [
@@ -90,8 +90,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Fri Dec 25, 2026 · 5:25 AM ET",
-      "lastSort": "2026-12-25T05:25:18-05:00",
+      "lastEt": "Fri Dec 25, 2026 · 6:02 AM ET",
+      "lastSort": "2026-12-25T06:02:38-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 24,
@@ -213,7 +213,7 @@
       "lastSort": "2026-11-18T05:25:00-05:00",
       "work": "Week 1 Day 3 chest + abs card sent",
       "needs": "—",
-      "share": 3,
+      "share": 4,
       "routines": [
         "5:30 AM workout check-in",
         "Post-workout log check"
@@ -229,7 +229,7 @@
       "lastSort": "2026-11-17T07:21:41-05:00",
       "work": "Morning rental check — flagged new and changed listings",
       "needs": "—",
-      "share": 8,
+      "share": 7,
       "routines": [
         "Morning rental listing check"
       ],
