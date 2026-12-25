@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-25T10:06:20-05:00",
-  "syncedAtEt": "Fri Dec 25, 2026 · 10:06 AM ET",
+  "syncedAt": "2026-12-25T10:31:05-05:00",
+  "syncedAtEt": "Fri Dec 25, 2026 · 10:31 AM ET",
   "kpis": {
-    "weeklyUsedPct": 18,
+    "weeklyUsedPct": 18.1,
     "resetEt": "Mon Dec 28 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -39,7 +39,7 @@
     },
     {
       "name": "Salem",
-      "share": 22
+      "share": 21
     },
     {
       "name": "Rick",
@@ -63,7 +63,7 @@
     },
     {
       "name": "Myers",
-      "share": 1
+      "share": 2
     }
   ],
   "dayShare": [
@@ -77,11 +77,11 @@
     },
     {
       "day": "Thu Dec 24",
-      "pct": 30
+      "pct": 31
     },
     {
       "day": "Fri Dec 25",
-      "pct": 10
+      "pct": 9
     }
   ],
   "bots": [
@@ -90,8 +90,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Fri Dec 25, 2026 · 10:06 AM ET",
-      "lastSort": "2026-12-25T10:06:20-05:00",
+      "lastEt": "Fri Dec 25, 2026 · 10:31 AM ET",
+      "lastSort": "2026-12-25T10:31:05-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 24,
@@ -198,7 +198,7 @@
       "lastSort": 1020,
       "work": "No readable chat since Oct 20; morning warehouse listings still consuming usage",
       "needs": "—",
-      "share": 22,
+      "share": 21,
       "routines": [
         "Morning warehouse listings (~55/wk)"
       ],
@@ -260,7 +260,7 @@
       "lastSort": 937,
       "work": "Last readable: movie recommendation card",
       "needs": "—",
-      "share": 1,
+      "share": 2,
       "routines": [],
       "group": "other"
     },
