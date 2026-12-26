@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-26T06:57:46-05:00",
-  "syncedAtEt": "Sat Dec 26, 2026 · 6:57 AM ET",
+  "syncedAt": "2026-12-26T07:30:12-05:00",
+  "syncedAtEt": "Sat Dec 26, 2026 · 7:30 AM ET",
   "kpis": {
-    "weeklyUsedPct": 18.9,
+    "weeklyUsedPct": 19.3,
     "resetEt": "Mon Dec 28 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -35,15 +35,15 @@
   "usageTop": [
     {
       "name": "J.A.R.V.I.S",
-      "share": 26
+      "share": 25
     },
     {
       "name": "Salem",
-      "share": 21
+      "share": 20
     },
     {
       "name": "Rick",
-      "share": 9
+      "share": 12
     },
     {
       "name": "Móvè",
@@ -69,23 +69,23 @@
   "dayShare": [
     {
       "day": "Tue Dec 22",
-      "pct": 17
+      "pct": 16
     },
     {
       "day": "Wed Dec 23",
-      "pct": 32
-    },
-    {
-      "day": "Thu Dec 24",
       "pct": 30
     },
     {
+      "day": "Thu Dec 24",
+      "pct": 29
+    },
+    {
       "day": "Fri Dec 25",
-      "pct": 12
+      "pct": 11
     },
     {
       "day": "Sat Dec 26",
-      "pct": 1
+      "pct": 6
     }
   ],
   "bots": [
@@ -94,11 +94,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Sat Dec 26, 2026 · 6:57 AM ET",
-      "lastSort": "2026-12-26T06:57:46-05:00",
+      "lastEt": "Sat Dec 26, 2026 · 7:30 AM ET",
+      "lastSort": "2026-12-26T07:30:12-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 26,
+      "share": 25,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -202,7 +202,7 @@
       "lastSort": 1020,
       "work": "No readable chat since Oct 20; morning warehouse listings still consuming usage",
       "needs": "—",
-      "share": 21,
+      "share": 20,
       "routines": [
         "Morning warehouse listings (~55/wk)"
       ],
@@ -233,7 +233,7 @@
       "lastSort": "2026-11-17T07:21:41-05:00",
       "work": "Morning rental check — flagged new and changed listings",
       "needs": "—",
-      "share": 9,
+      "share": 12,
       "routines": [
         "Morning rental listing check"
       ],
