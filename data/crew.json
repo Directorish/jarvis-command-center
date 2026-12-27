@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-27T15:30:16-05:00",
-  "syncedAtEt": "Sun Dec 27, 2026 · 3:30 PM ET",
+  "syncedAt": "2026-12-27T16:05:11-05:00",
+  "syncedAtEt": "Sun Dec 27, 2026 · 4:05 PM ET",
   "kpis": {
-    "weeklyUsedPct": 24.9,
+    "weeklyUsedPct": 26.1,
     "resetEt": "Mon Dec 28 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -35,11 +35,11 @@
   "usageTop": [
     {
       "name": "J.A.R.V.I.S",
-      "share": 25
+      "share": 24
     },
     {
       "name": "Salem",
-      "share": 21
+      "share": 23
     },
     {
       "name": "Rick",
@@ -47,11 +47,11 @@
     },
     {
       "name": "MILO",
-      "share": 8
+      "share": 7
     },
     {
       "name": "Móvè",
-      "share": 6
+      "share": 5
     },
     {
       "name": "JasonX",
@@ -69,7 +69,7 @@
   "dayShare": [
     {
       "day": "Tue Dec 22",
-      "pct": 13
+      "pct": 12
     },
     {
       "day": "Wed Dec 23",
@@ -77,7 +77,7 @@
     },
     {
       "day": "Thu Dec 24",
-      "pct": 20
+      "pct": 18
     },
     {
       "day": "Fri Dec 25",
@@ -89,7 +89,7 @@
     },
     {
       "day": "Sun Dec 27",
-      "pct": 20
+      "pct": 23
     }
   ],
   "bots": [
@@ -98,11 +98,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Sun Dec 27, 2026 · 3:30 PM ET",
-      "lastSort": "2026-12-27T15:30:16-05:00",
+      "lastEt": "Sun Dec 27, 2026 · 4:05 PM ET",
+      "lastSort": "2026-12-27T16:05:11-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 25,
+      "share": 24,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -175,7 +175,7 @@
       "lastSort": 1814,
       "work": "Work email debrief; new website quotes; booking follow-ups",
       "needs": "Draft approvals for pending client replies",
-      "share": 6,
+      "share": 5,
       "routines": [
         "Client/business/capital email debrief (~25/wk)"
       ],
@@ -190,7 +190,7 @@
       "lastSort": "2026-11-14T21:07:58-05:00",
       "work": "Saturday nightly check-in sent; streaks awaiting reply",
       "needs": "Reply to nightly check-in",
-      "share": 8,
+      "share": 7,
       "routines": [
         "Morning life brief",
         "Nightly check-in"
@@ -206,7 +206,7 @@
       "lastSort": 1020,
       "work": "No readable chat since Oct 20; morning warehouse listings still consuming usage",
       "needs": "—",
-      "share": 21,
+      "share": 23,
       "routines": [
         "Morning warehouse listings (~55/wk)"
       ],
