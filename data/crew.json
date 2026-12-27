@@ -1,6 +1,6 @@
 {
-  "syncedAt": "2026-12-27T09:33:41-05:00",
-  "syncedAtEt": "Sun Dec 27, 2026 · 9:33 AM ET",
+  "syncedAt": "2026-12-27T09:55:29-05:00",
+  "syncedAtEt": "Sun Dec 27, 2026 · 9:55 AM ET",
   "kpis": {
     "weeklyUsedPct": 21.6,
     "resetEt": "Mon Dec 28 · 6:33 PM ET",
@@ -35,7 +35,7 @@
   "usageTop": [
     {
       "name": "J.A.R.V.I.S",
-      "share": 27
+      "share": 28
     },
     {
       "name": "Salem",
@@ -73,7 +73,7 @@
     },
     {
       "day": "Wed Dec 23",
-      "pct": 28
+      "pct": 27
     },
     {
       "day": "Thu Dec 24",
@@ -89,7 +89,7 @@
     },
     {
       "day": "Sun Dec 27",
-      "pct": 9
+      "pct": 10
     }
   ],
   "bots": [
@@ -98,11 +98,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Sun Dec 27, 2026 · 9:33 AM ET",
-      "lastSort": "2026-12-27T09:33:41-05:00",
+      "lastEt": "Sun Dec 27, 2026 · 9:55 AM ET",
+      "lastSort": "2026-12-27T09:55:29-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 27,
+      "share": 28,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
