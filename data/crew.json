@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-27T04:56:44-05:00",
-  "syncedAtEt": "Sun Dec 27, 2026 · 4:56 AM ET",
+  "syncedAt": "2026-12-27T05:35:08-05:00",
+  "syncedAtEt": "Sun Dec 27, 2026 · 5:35 AM ET",
   "kpis": {
-    "weeklyUsedPct": 20.4,
+    "weeklyUsedPct": 20.5,
     "resetEt": "Mon Dec 28 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -55,11 +55,11 @@
     },
     {
       "name": "JasonX",
-      "share": 4
+      "share": 5
     },
     {
       "name": "ERICH",
-      "share": 3
+      "share": 2
     },
     {
       "name": "Myers",
@@ -98,8 +98,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Sun Dec 27, 2026 · 4:56 AM ET",
-      "lastSort": "2026-12-27T04:56:44-05:00",
+      "lastEt": "Sun Dec 27, 2026 · 5:35 AM ET",
+      "lastSort": "2026-12-27T05:35:08-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 27,
@@ -221,7 +221,7 @@
       "lastSort": "2026-11-18T05:25:00-05:00",
       "work": "Week 1 Day 3 chest + abs card sent",
       "needs": "—",
-      "share": 4,
+      "share": 5,
       "routines": [
         "5:30 AM workout check-in",
         "Post-workout log check"
@@ -252,7 +252,7 @@
       "lastSort": "2026-11-14T12:12:09-05:00",
       "work": "Flagged a new credit-file alert and asked for a look at the details",
       "needs": "Review the credit-file alert",
-      "share": 3,
+      "share": 2,
       "routines": [
         "Daily finance debrief",
         "Charge watch"
