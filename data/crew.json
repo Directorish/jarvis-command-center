@@ -1,6 +1,6 @@
 {
-  "syncedAt": "2026-12-28T17:28:44-05:00",
-  "syncedAtEt": "Mon Dec 28, 2026 · 5:28 PM ET",
+  "syncedAt": "2026-12-28T18:04:47-05:00",
+  "syncedAtEt": "Mon Dec 28, 2026 · 6:04 PM ET",
   "kpis": {
     "weeklyUsedPct": 30.1,
     "resetEt": "Mon Dec 28 · 6:33 PM ET",
@@ -51,7 +51,7 @@
     },
     {
       "name": "Móvè",
-      "share": 5
+      "share": 6
     },
     {
       "name": "JasonX",
@@ -77,11 +77,11 @@
     },
     {
       "day": "Thu Dec 24",
-      "pct": 17
+      "pct": 16
     },
     {
       "day": "Fri Dec 25",
-      "pct": 6
+      "pct": 7
     },
     {
       "day": "Sat Dec 26",
@@ -102,8 +102,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Mon Dec 28, 2026 · 5:28 PM ET",
-      "lastSort": "2026-12-28T17:28:44-05:00",
+      "lastEt": "Mon Dec 28, 2026 · 6:04 PM ET",
+      "lastSort": "2026-12-28T18:04:47-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 25,
@@ -179,7 +179,7 @@
       "lastSort": "2026-12-28T05:51:52-05:00",
       "work": "Morning email debrief sent; weekend client mail already answered",
       "needs": "Draft approvals for pending client replies",
-      "share": 5,
+      "share": 6,
       "routines": [
         "Client/business/capital email debrief (~25/wk)"
       ],
