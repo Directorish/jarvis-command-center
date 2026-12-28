@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-28T12:03:50-05:00",
-  "syncedAtEt": "Mon Dec 28, 2026 · 12:03 PM ET",
+  "syncedAt": "2026-12-28T12:26:48-05:00",
+  "syncedAtEt": "Mon Dec 28, 2026 · 12:26 PM ET",
   "kpis": {
-    "weeklyUsedPct": 29.7,
+    "weeklyUsedPct": 29.8,
     "resetEt": "Mon Dec 28 · 6:33 PM ET",
     "active": 8,
     "blocked": 2,
@@ -55,11 +55,11 @@
     },
     {
       "name": "JasonX",
-      "share": 5
+      "share": 4
     },
     {
       "name": "ERICH",
-      "share": 3
+      "share": 4
     },
     {
       "name": "Myers",
@@ -102,8 +102,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Mon Dec 28, 2026 · 12:03 PM ET",
-      "lastSort": "2026-12-28T12:03:50-05:00",
+      "lastEt": "Mon Dec 28, 2026 · 12:26 PM ET",
+      "lastSort": "2026-12-28T12:26:48-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 25,
@@ -225,7 +225,7 @@
       "lastSort": "2026-12-28T06:32:05-05:00",
       "work": "Set up a 16:8 fasting window and calorie-deficit plan; updated the daily 5:30 AM workout check-in",
       "needs": "—",
-      "share": 5,
+      "share": 4,
       "routines": [
         "5:30 AM workout check-in",
         "Post-workout log check"
@@ -256,7 +256,7 @@
       "lastSort": "2026-12-27T15:29:04-05:00",
       "work": "Checked a recent order for an unwanted subscription and added it to the daily charge watch",
       "needs": "Review the credit-file alert",
-      "share": 3,
+      "share": 4,
       "routines": [
         "Daily finance debrief",
         "Charge watch"
