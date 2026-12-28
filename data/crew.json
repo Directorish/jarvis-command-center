@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-28T05:33:43-05:00",
-  "syncedAtEt": "Mon Dec 28, 2026 · 5:33 AM ET",
+  "syncedAt": "2026-12-28T06:02:46-05:00",
+  "syncedAtEt": "Mon Dec 28, 2026 · 6:02 AM ET",
   "kpis": {
-    "weeklyUsedPct": 26.5,
+    "weeklyUsedPct": 26.7,
     "resetEt": "Mon Dec 28 · 6:33 PM ET",
     "active": 7,
     "blocked": 2,
@@ -39,7 +39,7 @@
     },
     {
       "name": "Salem",
-      "share": 23
+      "share": 22
     },
     {
       "name": "Rick",
@@ -51,7 +51,7 @@
     },
     {
       "name": "Móvè",
-      "share": 5
+      "share": 6
     },
     {
       "name": "JasonX",
@@ -73,7 +73,7 @@
     },
     {
       "day": "Wed Dec 23",
-      "pct": 20
+      "pct": 21
     },
     {
       "day": "Thu Dec 24",
@@ -89,11 +89,11 @@
     },
     {
       "day": "Sun Dec 27",
-      "pct": 24
+      "pct": 22
     },
     {
       "day": "Mon Dec 28",
-      "pct": 1
+      "pct": 2
     }
   ],
   "bots": [
@@ -102,8 +102,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Mon Dec 28, 2026 · 5:33 AM ET",
-      "lastSort": "2026-12-28T05:33:43-05:00",
+      "lastEt": "Mon Dec 28, 2026 · 6:02 AM ET",
+      "lastSort": "2026-12-28T06:02:46-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 24,
@@ -179,7 +179,7 @@
       "lastSort": 1814,
       "work": "Work email debrief; new website quotes; booking follow-ups",
       "needs": "Draft approvals for pending client replies",
-      "share": 5,
+      "share": 6,
       "routines": [
         "Client/business/capital email debrief (~25/wk)"
       ],
@@ -210,7 +210,7 @@
       "lastSort": 1020,
       "work": "No readable chat since Oct 20; morning warehouse listings still consuming usage",
       "needs": "—",
-      "share": 23,
+      "share": 22,
       "routines": [
         "Morning warehouse listings (~55/wk)"
       ],
