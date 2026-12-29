@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-28T18:33:52-05:00",
-  "syncedAtEt": "Mon Dec 28, 2026 · 6:33 PM ET",
+  "syncedAt": "2026-12-28T20:28:03-05:00",
+  "syncedAtEt": "Mon Dec 28, 2026 · 8:28 PM ET",
   "kpis": {
-    "weeklyUsedPct": 0,
+    "weeklyUsedPct": 0.3,
     "resetEt": "Mon Jan 4 · 6:33 PM ET",
     "active": 8,
     "blocked": 2,
@@ -34,66 +34,22 @@
   ],
   "usageTop": [
     {
-      "name": "J.A.R.V.I.S",
-      "share": 25
-    },
-    {
       "name": "Salem",
-      "share": 20
+      "share": 92
     },
     {
-      "name": "Rick",
-      "share": 15
-    },
-    {
-      "name": "MILO",
+      "name": "J.A.R.V.I.S",
       "share": 8
-    },
-    {
-      "name": "Móvè",
-      "share": 6
-    },
-    {
-      "name": "JasonX",
-      "share": 4
-    },
-    {
-      "name": "ERICH",
-      "share": 4
-    },
-    {
-      "name": "Myers",
-      "share": 1
     }
   ],
   "dayShare": [
     {
-      "day": "Tue Dec 22",
-      "pct": 10
-    },
-    {
-      "day": "Wed Dec 23",
-      "pct": 18
-    },
-    {
-      "day": "Thu Dec 24",
-      "pct": 16
-    },
-    {
-      "day": "Fri Dec 25",
-      "pct": 7
-    },
-    {
-      "day": "Sat Dec 26",
-      "pct": 7
-    },
-    {
-      "day": "Sun Dec 27",
-      "pct": 20
+      "day": "Tue Dec 29",
+      "pct": 99
     },
     {
       "day": "Mon Dec 28",
-      "pct": 13
+      "pct": 1
     }
   ],
   "bots": [
@@ -102,11 +58,11 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Mon Dec 28, 2026 · 6:33 PM ET",
-      "lastSort": "2026-12-28T18:33:52-05:00",
+      "lastEt": "Mon Dec 28, 2026 · 8:28 PM ET",
+      "lastSort": "2026-12-28T20:28:03-05:00",
       "work": "Command center refresh",
       "needs": "—",
-      "share": 25,
+      "share": 8,
       "routines": [
         "Apartment watch (~336/wk)",
         "Command center refresh (~336/wk)",
@@ -179,7 +135,7 @@
       "lastSort": "2026-12-28T05:51:52-05:00",
       "work": "Morning email debrief sent; weekend client mail already answered",
       "needs": "Draft approvals for pending client replies",
-      "share": 6,
+      "share": 0,
       "routines": [
         "Client/business/capital email debrief (~25/wk)"
       ],
@@ -194,7 +150,7 @@
       "lastSort": "2026-12-27T21:07:58-05:00",
       "work": "Sunday evening check-in and weekly review sent; streaks still awaiting reply",
       "needs": "Reply to nightly check-in",
-      "share": 8,
+      "share": 0,
       "routines": [
         "Morning life brief",
         "Nightly check-in"
@@ -210,7 +166,7 @@
       "lastSort": "2026-12-27T15:53:17-05:00",
       "work": "Finished a coloring-book remix and uploaded the updated files",
       "needs": "—",
-      "share": 20,
+      "share": 92,
       "routines": [
         "Morning warehouse listings (~55/wk)"
       ],
@@ -225,7 +181,7 @@
       "lastSort": "2026-12-28T06:32:05-05:00",
       "work": "Set up a 16:8 fasting window and calorie-deficit plan; updated the daily 5:30 AM workout check-in",
       "needs": "—",
-      "share": 4,
+      "share": 0,
       "routines": [
         "5:30 AM workout check-in",
         "Post-workout log check"
@@ -241,7 +197,7 @@
       "lastSort": "2026-12-27T15:37:17-05:00",
       "work": "Checked whether a rental unit was still listed across rental sites",
       "needs": "—",
-      "share": 15,
+      "share": 0,
       "routines": [
         "Morning rental listing check"
       ],
@@ -256,7 +212,7 @@
       "lastSort": "2026-12-27T15:29:04-05:00",
       "work": "Checked a recent order for an unwanted subscription and added it to the daily charge watch",
       "needs": "Review the credit-file alert",
-      "share": 4,
+      "share": 0,
       "routines": [
         "Daily finance debrief",
         "Charge watch"
@@ -272,7 +228,7 @@
       "lastSort": "2026-12-27T00:42:39-05:00",
       "work": "Answered where a horror series can be streamed",
       "needs": "—",
-      "share": 1,
+      "share": 0,
       "routines": [],
       "group": "other"
     },
