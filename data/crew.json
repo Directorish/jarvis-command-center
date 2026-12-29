@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-29T05:30:21-05:00",
-  "syncedAtEt": "Tue Dec 29, 2026 · 5:30 AM ET",
+  "syncedAt": "2026-12-29T05:58:03-05:00",
+  "syncedAtEt": "Tue Dec 29, 2026 · 5:58 AM ET",
   "kpis": {
-    "weeklyUsedPct": 19.6,
+    "weeklyUsedPct": 19.7,
     "resetEt": "Mon Jan 4 · 6:33 PM ET",
     "active": 8,
     "blocked": 2,
@@ -39,7 +39,11 @@
     },
     {
       "name": "MILO",
-      "share": 2
+      "share": 1
+    },
+    {
+      "name": "JasonX",
+      "share": 1
     }
   ],
   "dayShare": [
@@ -54,8 +58,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Tue Dec 29, 2026 · 5:30 AM ET",
-      "lastSort": "2026-12-29T05:30:21-05:00",
+      "lastEt": "Tue Dec 29, 2026 · 5:58 AM ET",
+      "lastSort": "2026-12-29T05:58:03-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 0,
@@ -146,7 +150,7 @@
       "lastSort": "2026-12-27T21:07:58-05:00",
       "work": "Sunday evening check-in and weekly review sent; streaks still awaiting reply",
       "needs": "Reply to nightly check-in",
-      "share": 2,
+      "share": 1,
       "routines": [
         "Morning life brief",
         "Nightly check-in"
@@ -177,7 +181,7 @@
       "lastSort": "2026-12-28T06:32:05-05:00",
       "work": "Set up a 16:8 fasting window and calorie-deficit plan; updated the daily 5:30 AM workout check-in",
       "needs": "—",
-      "share": 0,
+      "share": 1,
       "routines": [
         "5:30 AM workout check-in",
         "Post-workout log check"
