@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-29T11:33:48-05:00",
-  "syncedAtEt": "Tue Dec 29, 2026 · 11:33 AM ET",
+  "syncedAt": "2026-12-29T12:02:14-05:00",
+  "syncedAtEt": "Tue Dec 29, 2026 · 12:02 PM ET",
   "kpis": {
-    "weeklyUsedPct": 39,
+    "weeklyUsedPct": 40.2,
     "resetEt": "Mon Jan 4 · 6:33 PM ET",
     "active": 8,
     "blocked": 2,
@@ -48,6 +48,10 @@
     {
       "name": "MILO",
       "share": 1
+    },
+    {
+      "name": "ERICH",
+      "share": 1
     }
   ],
   "dayShare": [
@@ -62,8 +66,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Tue Dec 29, 2026 · 11:33 AM ET",
-      "lastSort": "2026-12-29T11:33:48-05:00",
+      "lastEt": "Tue Dec 29, 2026 · 12:02 PM ET",
+      "lastSort": "2026-12-29T12:02:14-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 1,
@@ -216,7 +220,7 @@
       "lastSort": "2026-12-27T15:29:04-05:00",
       "work": "Checked a recent order for an unwanted subscription and added it to the daily charge watch",
       "needs": "Review the credit-file alert",
-      "share": 0,
+      "share": 1,
       "routines": [
         "Daily finance debrief",
         "Charge watch"
