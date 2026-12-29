@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-29T08:32:39-05:00",
-  "syncedAtEt": "Tue Dec 29, 2026 · 8:32 AM ET",
+  "syncedAt": "2026-12-29T09:04:02-05:00",
+  "syncedAtEt": "Tue Dec 29, 2026 · 9:04 AM ET",
   "kpis": {
-    "weeklyUsedPct": 21,
+    "weeklyUsedPct": 21.1,
     "resetEt": "Mon Jan 4 · 6:33 PM ET",
     "active": 8,
     "blocked": 2,
@@ -35,7 +35,7 @@
   "usageTop": [
     {
       "name": "Salem",
-      "share": 78
+      "share": 77
     },
     {
       "name": "Rick",
@@ -51,6 +51,10 @@
     },
     {
       "name": "ERICH",
+      "share": 1
+    },
+    {
+      "name": "Móvè",
       "share": 1
     },
     {
@@ -70,8 +74,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Tue Dec 29, 2026 · 8:32 AM ET",
-      "lastSort": "2026-12-29T08:32:39-05:00",
+      "lastEt": "Tue Dec 29, 2026 · 9:04 AM ET",
+      "lastSort": "2026-12-29T09:04:02-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 1,
@@ -147,7 +151,7 @@
       "lastSort": "2026-12-28T05:51:52-05:00",
       "work": "Morning email debrief sent; weekend client mail already answered",
       "needs": "Draft approvals for pending client replies",
-      "share": 0,
+      "share": 1,
       "routines": [
         "Client/business/capital email debrief (~25/wk)"
       ],
@@ -178,7 +182,7 @@
       "lastSort": "2026-12-27T15:53:17-05:00",
       "work": "Finished a coloring-book remix and uploaded the updated files",
       "needs": "—",
-      "share": 78,
+      "share": 77,
       "routines": [
         "Morning warehouse listings (~55/wk)"
       ],
