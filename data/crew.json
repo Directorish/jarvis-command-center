@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-29T10:56:29-05:00",
-  "syncedAtEt": "Tue Dec 29, 2026 · 10:56 AM ET",
+  "syncedAt": "2026-12-29T11:33:48-05:00",
+  "syncedAtEt": "Tue Dec 29, 2026 · 11:33 AM ET",
   "kpis": {
-    "weeklyUsedPct": 36.1,
+    "weeklyUsedPct": 39,
     "resetEt": "Mon Jan 4 · 6:33 PM ET",
     "active": 8,
     "blocked": 2,
@@ -35,7 +35,7 @@
   "usageTop": [
     {
       "name": "Salem",
-      "share": 85
+      "share": 86
     },
     {
       "name": "Rick",
@@ -47,10 +47,6 @@
     },
     {
       "name": "MILO",
-      "share": 1
-    },
-    {
-      "name": "ERICH",
       "share": 1
     }
   ],
@@ -66,8 +62,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Tue Dec 29, 2026 · 10:56 AM ET",
-      "lastSort": "2026-12-29T10:56:29-05:00",
+      "lastEt": "Tue Dec 29, 2026 · 11:33 AM ET",
+      "lastSort": "2026-12-29T11:33:48-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 1,
@@ -174,7 +170,7 @@
       "lastSort": "2026-12-27T15:53:17-05:00",
       "work": "Finished a coloring-book remix and uploaded the updated files",
       "needs": "—",
-      "share": 85,
+      "share": 86,
       "routines": [
         "Morning warehouse listings (~55/wk)"
       ],
@@ -220,7 +216,7 @@
       "lastSort": "2026-12-27T15:29:04-05:00",
       "work": "Checked a recent order for an unwanted subscription and added it to the daily charge watch",
       "needs": "Review the credit-file alert",
-      "share": 1,
+      "share": 0,
       "routines": [
         "Daily finance debrief",
         "Charge watch"
