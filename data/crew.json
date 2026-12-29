@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-28T23:56:14-05:00",
-  "syncedAtEt": "Mon Dec 28, 2026 · 11:56 PM ET",
+  "syncedAt": "2026-12-29T00:29:00-05:00",
+  "syncedAtEt": "Tue Dec 29, 2026 · 12:29 AM ET",
   "kpis": {
-    "weeklyUsedPct": 17.2,
+    "weeklyUsedPct": 19.3,
     "resetEt": "Mon Jan 4 · 6:33 PM ET",
     "active": 8,
     "blocked": 2,
@@ -35,7 +35,7 @@
   "usageTop": [
     {
       "name": "Salem",
-      "share": 80
+      "share": 82
     },
     {
       "name": "MILO",
@@ -45,7 +45,7 @@
   "dayShare": [
     {
       "day": "Tue Dec 29",
-      "pct": 89
+      "pct": 90
     }
   ],
   "bots": [
@@ -54,8 +54,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Mon Dec 28, 2026 · 11:56 PM ET",
-      "lastSort": "2026-12-28T23:56:14-05:00",
+      "lastEt": "Tue Dec 29, 2026 · 12:29 AM ET",
+      "lastSort": "2026-12-29T00:29:00-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 0,
@@ -162,7 +162,7 @@
       "lastSort": "2026-12-27T15:53:17-05:00",
       "work": "Finished a coloring-book remix and uploaded the updated files",
       "needs": "—",
-      "share": 80,
+      "share": 82,
       "routines": [
         "Morning warehouse listings (~55/wk)"
       ],
