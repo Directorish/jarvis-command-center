@@ -1,15 +1,6 @@
 {
   "points": [
     {
-      "t": "2026-12-26T00:33:37-05:00",
-      "et": "Dec 26 12:33 AM",
-      "weeklyUsedPct": 18.6,
-      "active": 7,
-      "blocked": 2,
-      "needsYou": 5,
-      "quietIdle": 28
-    },
-    {
       "t": "2026-12-26T00:58:16-05:00",
       "et": "Dec 26 12:58 AM",
       "weeklyUsedPct": 18.7,
@@ -1794,6 +1785,15 @@
     {
       "t": "2026-12-30T04:27:41-05:00",
       "et": "Dec 30 4:27 AM",
+      "weeklyUsedPct": 74.3,
+      "active": 8,
+      "blocked": 2,
+      "needsYou": 5,
+      "quietIdle": 27
+    },
+    {
+      "t": "2026-12-30T04:56:07-05:00",
+      "et": "Dec 30 4:56 AM",
       "weeklyUsedPct": 74.3,
       "active": 8,
       "blocked": 2,
