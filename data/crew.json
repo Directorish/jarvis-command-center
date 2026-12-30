@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-29T20:55:47-05:00",
-  "syncedAtEt": "Tue Dec 29, 2026 · 8:55 PM ET",
+  "syncedAt": "2026-12-29T21:33:35-05:00",
+  "syncedAtEt": "Tue Dec 29, 2026 · 9:33 PM ET",
   "kpis": {
-    "weeklyUsedPct": 74.2,
+    "weeklyUsedPct": 74.3,
     "resetEt": "Mon Jan 4 · 6:33 PM ET",
     "active": 8,
     "blocked": 2,
@@ -42,22 +42,22 @@
       "share": 1
     },
     {
-      "name": "Rick",
+      "name": "MILO",
       "share": 1
     },
     {
-      "name": "MILO",
+      "name": "Rick",
       "share": 1
     }
   ],
   "dayShare": [
     {
       "day": "Tue Dec 29",
-      "pct": 88
+      "pct": 87
     },
     {
       "day": "Wed Dec 30",
-      "pct": 2
+      "pct": 3
     }
   ],
   "bots": [
@@ -66,8 +66,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Tue Dec 29, 2026 · 8:55 PM ET",
-      "lastSort": "2026-12-29T20:55:47-05:00",
+      "lastEt": "Tue Dec 29, 2026 · 9:33 PM ET",
+      "lastSort": "2026-12-29T21:33:35-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 1,
