@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-30T05:33:36-05:00",
-  "syncedAtEt": "Wed Dec 30, 2026 · 5:33 AM ET",
+  "syncedAt": "2026-12-30T05:57:36-05:00",
+  "syncedAtEt": "Wed Dec 30, 2026 · 5:57 AM ET",
   "kpis": {
-    "weeklyUsedPct": 74.4,
+    "weeklyUsedPct": 74.5,
     "resetEt": "Mon Jan 4 · 6:33 PM ET",
     "active": 8,
     "blocked": 2,
@@ -35,7 +35,7 @@
   "usageTop": [
     {
       "name": "Salem",
-      "share": 85
+      "share": 84
     },
     {
       "name": "J.A.R.V.I.S",
@@ -48,16 +48,20 @@
     {
       "name": "Rick",
       "share": 1
+    },
+    {
+      "name": "ERICH",
+      "share": 1
     }
   ],
   "dayShare": [
     {
       "day": "Tue Dec 29",
-      "pct": 87
+      "pct": 88
     },
     {
       "day": "Wed Dec 30",
-      "pct": 3
+      "pct": 2
     }
   ],
   "bots": [
@@ -66,8 +70,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Wed Dec 30, 2026 · 5:33 AM ET",
-      "lastSort": "2026-12-30T05:33:36-05:00",
+      "lastEt": "Wed Dec 30, 2026 · 5:57 AM ET",
+      "lastSort": "2026-12-30T05:57:36-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 1,
@@ -174,7 +178,7 @@
       "lastSort": "2026-12-27T15:53:17-05:00",
       "work": "Finished a coloring-book remix and uploaded the updated files",
       "needs": "—",
-      "share": 85,
+      "share": 84,
       "routines": [
         "Morning warehouse listings (~55/wk)"
       ],
@@ -220,7 +224,7 @@
       "lastSort": "2026-12-27T15:29:04-05:00",
       "work": "Checked a recent order for an unwanted subscription and added it to the daily charge watch",
       "needs": "Review the credit-file alert",
-      "share": 0,
+      "share": 1,
       "routines": [
         "Daily finance debrief",
         "Charge watch"
