@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-31T05:34:38-05:00",
-  "syncedAtEt": "Thu Dec 31, 2026 · 5:34 AM ET",
+  "syncedAt": "2026-12-31T05:59:31-05:00",
+  "syncedAtEt": "Thu Dec 31, 2026 · 5:59 AM ET",
   "kpis": {
-    "weeklyUsedPct": 82.4,
+    "weeklyUsedPct": 82.5,
     "resetEt": "Mon Jan 4 · 6:33 PM ET",
     "active": 8,
     "blocked": 2,
@@ -54,18 +54,18 @@
       "share": 1
     },
     {
-      "name": "JasonX",
+      "name": "Móvè",
       "share": 1
     }
   ],
   "dayShare": [
     {
       "day": "Tue Dec 29",
-      "pct": 78
+      "pct": 79
     },
     {
       "day": "Wed Dec 30",
-      "pct": 6
+      "pct": 5
     },
     {
       "day": "Thu Dec 31",
@@ -78,8 +78,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Thu Dec 31, 2026 · 5:34 AM ET",
-      "lastSort": "2026-12-31T05:34:38-05:00",
+      "lastEt": "Thu Dec 31, 2026 · 5:59 AM ET",
+      "lastSort": "2026-12-31T05:59:31-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 2,
@@ -155,7 +155,7 @@
       "lastSort": "2026-12-28T05:51:52-05:00",
       "work": "Morning email debrief sent; weekend client mail already answered",
       "needs": "Draft approvals for pending client replies",
-      "share": 0,
+      "share": 1,
       "routines": [
         "Client/business/capital email debrief (~25/wk)"
       ],
@@ -201,7 +201,7 @@
       "lastSort": "2026-12-28T06:32:05-05:00",
       "work": "Set up a 16:8 fasting window and calorie-deficit plan; updated the daily 5:30 AM workout check-in",
       "needs": "—",
-      "share": 1,
+      "share": 0,
       "routines": [
         "5:30 AM workout check-in",
         "Post-workout log check"
