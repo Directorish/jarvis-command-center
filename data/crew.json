@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-31T07:57:41-05:00",
-  "syncedAtEt": "Thu Dec 31, 2026 · 7:57 AM ET",
+  "syncedAt": "2026-12-31T08:26:34-05:00",
+  "syncedAtEt": "Thu Dec 31, 2026 · 8:26 AM ET",
   "kpis": {
-    "weeklyUsedPct": 83.5,
+    "weeklyUsedPct": 83.8,
     "resetEt": "Mon Jan 4 · 6:33 PM ET",
     "active": 8,
     "blocked": 2,
@@ -38,11 +38,11 @@
       "share": 82
     },
     {
-      "name": "Rick",
+      "name": "J.A.R.V.I.S",
       "share": 2
     },
     {
-      "name": "J.A.R.V.I.S",
+      "name": "Rick",
       "share": 2
     },
     {
@@ -56,6 +56,10 @@
     {
       "name": "Móvè",
       "share": 1
+    },
+    {
+      "name": "JasonX",
+      "share": 1
     }
   ],
   "dayShare": [
@@ -65,7 +69,7 @@
     },
     {
       "day": "Wed Dec 30",
-      "pct": 5
+      "pct": 6
     },
     {
       "day": "Thu Dec 31",
@@ -78,8 +82,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Thu Dec 31, 2026 · 7:57 AM ET",
-      "lastSort": "2026-12-31T07:57:41-05:00",
+      "lastEt": "Thu Dec 31, 2026 · 8:26 AM ET",
+      "lastSort": "2026-12-31T08:26:34-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 2,
@@ -201,7 +205,7 @@
       "lastSort": "2026-12-28T06:32:05-05:00",
       "work": "Set up a 16:8 fasting window and calorie-deficit plan; updated the daily 5:30 AM workout check-in",
       "needs": "—",
-      "share": 0,
+      "share": 1,
       "routines": [
         "5:30 AM workout check-in",
         "Post-workout log check"
