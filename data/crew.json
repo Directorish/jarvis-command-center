@@ -1,6 +1,6 @@
 {
-  "syncedAt": "2026-12-30T23:33:47-05:00",
-  "syncedAtEt": "Wed Dec 30, 2026 · 11:33 PM ET",
+  "syncedAt": "2026-12-30T23:56:25-05:00",
+  "syncedAtEt": "Wed Dec 30, 2026 · 11:56 PM ET",
   "kpis": {
     "weeklyUsedPct": 82.3,
     "resetEt": "Mon Jan 4 · 6:33 PM ET",
@@ -35,7 +35,7 @@
   "usageTop": [
     {
       "name": "Salem",
-      "share": 84
+      "share": 83
     },
     {
       "name": "J.A.R.V.I.S",
@@ -52,16 +52,20 @@
     {
       "name": "MILO",
       "share": 1
+    },
+    {
+      "name": "Móvè",
+      "share": 1
     }
   ],
   "dayShare": [
     {
       "day": "Tue Dec 29",
-      "pct": 78
+      "pct": 79
     },
     {
       "day": "Wed Dec 30",
-      "pct": 6
+      "pct": 5
     },
     {
       "day": "Thu Dec 31",
@@ -74,8 +78,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Wed Dec 30, 2026 · 11:33 PM ET",
-      "lastSort": "2026-12-30T23:33:47-05:00",
+      "lastEt": "Wed Dec 30, 2026 · 11:56 PM ET",
+      "lastSort": "2026-12-30T23:56:25-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 2,
@@ -151,7 +155,7 @@
       "lastSort": "2026-12-28T05:51:52-05:00",
       "work": "Morning email debrief sent; weekend client mail already answered",
       "needs": "Draft approvals for pending client replies",
-      "share": 0,
+      "share": 1,
       "routines": [
         "Client/business/capital email debrief (~25/wk)"
       ],
@@ -182,7 +186,7 @@
       "lastSort": "2026-12-27T15:53:17-05:00",
       "work": "Finished a coloring-book remix and uploaded the updated files",
       "needs": "—",
-      "share": 84,
+      "share": 83,
       "routines": [
         "Morning warehouse listings (~55/wk)"
       ],
