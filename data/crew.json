@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-31T19:55:46-05:00",
-  "syncedAtEt": "Thu Dec 31, 2026 · 7:55 PM ET",
+  "syncedAt": "2026-12-31T20:30:24-05:00",
+  "syncedAtEt": "Thu Dec 31, 2026 · 8:30 PM ET",
   "kpis": {
-    "weeklyUsedPct": 85.9,
+    "weeklyUsedPct": 86,
     "resetEt": "Mon Jan 4 · 6:33 PM ET",
     "active": 8,
     "blocked": 2,
@@ -42,11 +42,19 @@
       "share": 3
     },
     {
+      "name": "M2BOT",
+      "share": 2
+    },
+    {
       "name": "Rick",
       "share": 2
     },
     {
       "name": "ERICH",
+      "share": 1
+    },
+    {
+      "name": "KLAUS",
       "share": 1
     },
     {
@@ -82,8 +90,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Thu Dec 31, 2026 · 7:55 PM ET",
-      "lastSort": "2026-12-31T19:55:46-05:00",
+      "lastEt": "Thu Dec 31, 2026 · 8:30 PM ET",
+      "lastSort": "2026-12-31T20:30:24-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 3,
@@ -538,7 +546,7 @@
       "lastSort": "2026-11-07T23:55:42-05:00",
       "work": "Followed up on a subscription support email and relayed the reply",
       "needs": "—",
-      "share": 0,
+      "share": 1,
       "routines": [],
       "group": "other"
     },
