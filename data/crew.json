@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-31T20:57:33-05:00",
-  "syncedAtEt": "Thu Dec 31, 2026 · 8:57 PM ET",
+  "syncedAt": "2026-12-31T21:25:21-05:00",
+  "syncedAtEt": "Thu Dec 31, 2026 · 9:25 PM ET",
   "kpis": {
-    "weeklyUsedPct": 86.1,
+    "weeklyUsedPct": 86.2,
     "resetEt": "Mon Jan 4 · 6:33 PM ET",
     "active": 8,
     "blocked": 2,
@@ -54,11 +54,11 @@
       "share": 1
     },
     {
-      "name": "KLAUS",
+      "name": "MILO",
       "share": 1
     },
     {
-      "name": "MILO",
+      "name": "KLAUS",
       "share": 1
     },
     {
@@ -90,8 +90,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Thu Dec 31, 2026 · 8:57 PM ET",
-      "lastSort": "2026-12-31T20:57:33-05:00",
+      "lastEt": "Thu Dec 31, 2026 · 9:25 PM ET",
+      "lastSort": "2026-12-31T21:25:21-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 3,
