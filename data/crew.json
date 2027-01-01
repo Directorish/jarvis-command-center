@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2027-01-01T07:01:38-05:00",
-  "syncedAtEt": "Fri Jan 1, 2027 · 7:01 AM ET",
+  "syncedAt": "2027-01-01T07:28:31-05:00",
+  "syncedAtEt": "Fri Jan 1, 2027 · 7:28 AM ET",
   "kpis": {
-    "weeklyUsedPct": 86.5,
+    "weeklyUsedPct": 86.9,
     "resetEt": "Mon Jan 4 · 6:33 PM ET",
     "active": 8,
     "blocked": 2,
@@ -35,26 +35,26 @@
   "usageTop": [
     {
       "name": "Salem",
-      "share": 80
+      "share": 79
     },
     {
       "name": "J.A.R.V.I.S",
       "share": 3
     },
     {
-      "name": "M2BOT",
-      "share": 2
-    },
-    {
       "name": "Rick",
       "share": 2
     },
     {
-      "name": "ERICH",
-      "share": 1
+      "name": "M2BOT",
+      "share": 2
     },
     {
       "name": "MILO",
+      "share": 1
+    },
+    {
+      "name": "ERICH",
       "share": 1
     },
     {
@@ -73,7 +73,7 @@
   "dayShare": [
     {
       "day": "Tue Dec 29",
-      "pct": 75
+      "pct": 74
     },
     {
       "day": "Wed Dec 30",
@@ -81,7 +81,7 @@
     },
     {
       "day": "Thu Dec 31",
-      "pct": 11
+      "pct": 12
     }
   ],
   "bots": [
@@ -90,8 +90,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Fri Jan 1, 2027 · 7:01 AM ET",
-      "lastSort": "2027-01-01T07:01:38-05:00",
+      "lastEt": "Fri Jan 1, 2027 · 7:28 AM ET",
+      "lastSort": "2027-01-01T07:28:31-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 3,
@@ -198,7 +198,7 @@
       "lastSort": "2026-12-27T15:53:17-05:00",
       "work": "Finished a coloring-book remix and uploaded the updated files",
       "needs": "—",
-      "share": 80,
+      "share": 79,
       "routines": [
         "Morning warehouse listings (~55/wk)"
       ],
