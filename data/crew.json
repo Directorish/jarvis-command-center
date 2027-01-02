@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2027-01-01T20:55:43-05:00",
-  "syncedAtEt": "Fri Jan 1, 2027 · 8:55 PM ET",
+  "syncedAt": "2027-01-01T21:34:01-05:00",
+  "syncedAtEt": "Fri Jan 1, 2027 · 9:34 PM ET",
   "kpis": {
-    "weeklyUsedPct": 87.9,
+    "weeklyUsedPct": 88.1,
     "resetEt": "Mon Jan 4 · 6:33 PM ET",
     "active": 8,
     "blocked": 2,
@@ -35,7 +35,7 @@
   "usageTop": [
     {
       "name": "Salem",
-      "share": 79
+      "share": 78
     },
     {
       "name": "J.A.R.V.I.S",
@@ -50,11 +50,11 @@
       "share": 2
     },
     {
-      "name": "ERICH",
-      "share": 1
+      "name": "MILO",
+      "share": 2
     },
     {
-      "name": "MILO",
+      "name": "ERICH",
       "share": 1
     },
     {
@@ -73,7 +73,7 @@
   "dayShare": [
     {
       "day": "Tue Dec 29",
-      "pct": 74
+      "pct": 73
     },
     {
       "day": "Wed Dec 30",
@@ -85,7 +85,7 @@
     },
     {
       "day": "Fri Jan 1",
-      "pct": 3
+      "pct": 4
     }
   ],
   "bots": [
@@ -94,8 +94,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Fri Jan 1, 2027 · 8:55 PM ET",
-      "lastSort": "2027-01-01T20:55:43-05:00",
+      "lastEt": "Fri Jan 1, 2027 · 9:34 PM ET",
+      "lastSort": "2027-01-01T21:34:01-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 3,
@@ -186,7 +186,7 @@
       "lastSort": "2026-12-27T21:07:58-05:00",
       "work": "Sunday evening check-in and weekly review sent; streaks still awaiting reply",
       "needs": "Reply to nightly check-in",
-      "share": 1,
+      "share": 2,
       "routines": [
         "Morning life brief",
         "Nightly check-in"
@@ -202,7 +202,7 @@
       "lastSort": "2026-12-27T15:53:17-05:00",
       "work": "Finished a coloring-book remix and uploaded the updated files",
       "needs": "—",
-      "share": 79,
+      "share": 78,
       "routines": [
         "Morning warehouse listings (~55/wk)"
       ],
