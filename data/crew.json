@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2027-01-02T06:58:48-05:00",
-  "syncedAtEt": "Sat Jan 2, 2027 · 6:58 AM ET",
+  "syncedAt": "2027-01-02T07:34:25-05:00",
+  "syncedAtEt": "Sat Jan 2, 2027 · 7:34 AM ET",
   "kpis": {
-    "weeklyUsedPct": 88.2,
+    "weeklyUsedPct": 88.9,
     "resetEt": "Mon Jan 4 · 6:33 PM ET",
     "active": 8,
     "blocked": 2,
@@ -43,7 +43,7 @@
     },
     {
       "name": "Rick",
-      "share": 2
+      "share": 3
     },
     {
       "name": "M2BOT",
@@ -81,11 +81,15 @@
     },
     {
       "day": "Thu Dec 31",
-      "pct": 11
+      "pct": 10
     },
     {
       "day": "Fri Jan 1",
-      "pct": 4
+      "pct": 3
+    },
+    {
+      "day": "Sat Jan 2",
+      "pct": 2
     }
   ],
   "bots": [
@@ -94,8 +98,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Sat Jan 2, 2027 · 6:58 AM ET",
-      "lastSort": "2027-01-02T06:58:48-05:00",
+      "lastEt": "Sat Jan 2, 2027 · 7:34 AM ET",
+      "lastSort": "2027-01-02T07:34:25-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 3,
@@ -233,7 +237,7 @@
       "lastSort": "2026-12-27T15:37:17-05:00",
       "work": "Checked whether a rental unit was still listed across rental sites",
       "needs": "—",
-      "share": 2,
+      "share": 3,
       "routines": [
         "Morning rental listing check"
       ],
