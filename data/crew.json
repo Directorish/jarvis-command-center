@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2027-01-02T08:03:50-05:00",
-  "syncedAtEt": "Sat Jan 2, 2027 · 8:03 AM ET",
+  "syncedAt": "2027-01-02T08:25:49-05:00",
+  "syncedAtEt": "Sat Jan 2, 2027 · 8:25 AM ET",
   "kpis": {
-    "weeklyUsedPct": 89,
+    "weeklyUsedPct": 89.2,
     "resetEt": "Mon Jan 4 · 6:33 PM ET",
     "active": 8,
     "blocked": 2,
@@ -35,7 +35,7 @@
   "usageTop": [
     {
       "name": "Salem",
-      "share": 78
+      "share": 77
     },
     {
       "name": "J.A.R.V.I.S",
@@ -73,7 +73,7 @@
   "dayShare": [
     {
       "day": "Tue Dec 29",
-      "pct": 73
+      "pct": 72
     },
     {
       "day": "Wed Dec 30",
@@ -81,7 +81,7 @@
     },
     {
       "day": "Thu Dec 31",
-      "pct": 10
+      "pct": 11
     },
     {
       "day": "Fri Jan 1",
@@ -98,8 +98,8 @@
       "name": "J.A.R.V.I.S · C.E.O",
       "role": "Chief Executive Officer",
       "status": "active",
-      "lastEt": "Sat Jan 2, 2027 · 8:03 AM ET",
-      "lastSort": "2027-01-02T08:03:50-05:00",
+      "lastEt": "Sat Jan 2, 2027 · 8:25 AM ET",
+      "lastSort": "2027-01-02T08:25:49-05:00",
       "work": "Command center refresh",
       "needs": "—",
       "share": 3,
@@ -206,7 +206,7 @@
       "lastSort": "2026-12-27T15:53:17-05:00",
       "work": "Finished a coloring-book remix and uploaded the updated files",
       "needs": "—",
-      "share": 78,
+      "share": 77,
       "routines": [
         "Morning warehouse listings (~55/wk)"
       ],
